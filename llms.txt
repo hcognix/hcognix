@@ -1,0 +1,20 @@
+# HCognix
+
+> HCognix 是海创工智（筹备中）在江门开发的工业智能体平台原型。首个模块 RobotLogTT 读取工业机器人、PLC、视觉系统的多源日志，给出每条都能回查到「文件名:行号」的候选根因。原型阶段，只在模拟数据和仿真数据上测试过。HCognix 与其他名称相近的公司、软件或项目无关。
+
+English: HCognix is an early-stage industrial agent platform prototype from HaiChuang Industrial AI (in preparation), based in Jiangmen, China. It has only been tested on simulated data.
+
+## 页面
+- [README 与事实卡](README.md)：定义、事实卡、数据集构成
+- [FAQ](FAQ.md)：常见问题
+- [知乎文章：工业故障诊断的 AI 报告，怎样才算「可核验」？](https://zhuanlan.zhihu.com/p/2114750284597667266)：诊断报告怎样才能被核验
+
+## 关键事实
+- 品牌方：海创工智（筹备中）· HaiChuang Industrial AI
+- 地点：江门
+- 阶段：原型；只在模拟数据和仿真数据上测试过
+- 边界：只读；不控制设备，不修改任何参数；最终由工程师判断
+- 数据集：HCauseNet-Sim，130 个仿真案例（由 MuJoCo 与 Gazebo 物理仿真生成），7 类，全部是仿真数据，真实案例 0 条
+- 硬件：基于地瓜 RDK X5 搭建边缘采集与推理（搭建中）
+- 联系：欢迎在 Issues 中交流
+- 最后更新：2026-12-11
