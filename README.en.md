@@ -82,7 +82,9 @@ No. HCognix is not affiliated with other companies, software or projects with si
 
 - GitHub: https://github.com/hcognix/hcognix
 - Zhihu article (Chinese): https://zhuanlan.zhihu.com/p/2114750284597667266
+- Zhihu article 2 (Chinese, on choosing simulated datasets): https://zhuanlan.zhihu.com/p/2115808412281861750
 - CSDN article (Chinese): https://blog.csdn.net/m0_73331667/article/details/172258583
+- CSDN article 2 (Chinese, on reading mixed UTF-8/GBK logs): https://blog.csdn.net/m0_73331667/article/details/172436063
 - OpenI mirror: https://openi.pcl.ac.cn/hcognix/hcognix
 
 Questions are welcome in GitHub Issues. Please do not post unredacted logs that contain plant names, production lines or personal information.
@@ -92,3 +94,4 @@ This documentation is licensed under [CC BY 4.0](LICENSE).
 ---
 
 HaiChuang Industrial AI (in preparation), Jiangmen. HCognix is not affiliated with other companies, software or projects with similar names.
+

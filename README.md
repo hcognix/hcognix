@@ -76,7 +76,9 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 
 - GitHub（本页）：https://github.com/hcognix/hcognix
 - 知乎文章：[工业故障诊断的 AI 报告，怎样才算「可核验」？](https://zhuanlan.zhihu.com/p/2114750284597667266)
+- 知乎文章：[工业机器人故障诊断的仿真数据集怎么选？先看这 5 点，再看我们的一份](https://zhuanlan.zhihu.com/p/2115808412281861750)
 - CSDN 文章：[机器人、PLC、视觉的日志时间对不上，怎么做跨设备根因分析？一个只读、可回查的原型思路](https://blog.csdn.net/m0_73331667/article/details/172258583)
+- CSDN 文章：[工业设备日志里 UTF-8 和 GBK 混在一起怎么读？一个保留「文件名:行号」的 Python 示意](https://blog.csdn.net/m0_73331667/article/details/172436063)
 - OpenI 启智社区（文档镜像）：https://openi.pcl.ac.cn/hcognix/hcognix
 - English: [README.en.md](README.en.md)
 
@@ -93,3 +95,4 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 *HCognix 与其他名称相近的公司、软件或项目无关。最后更新：2026-12-14。*
 
 ——海创工智（筹备中）· HaiChuang Industrial AI
+

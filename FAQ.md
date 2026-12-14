@@ -62,7 +62,7 @@ HCauseNet 是 HCognix 的工业故障数据集。当前版本 HCauseNet-Sim 是�
 130 个仿真案例中，MuJoCo 生成 90 个，Gazebo 生成 40 个。全部是仿真数据，真实案例 0 条。
 
 ### 在哪里可以看到 HCognix 的公开页面？
-GitHub：https://github.com/hcognix/hcognix；知乎文章：[工业故障诊断的 AI 报告，怎样才算「可核验」？](https://zhuanlan.zhihu.com/p/2114750284597667266)；CSDN 文章：[机器人、PLC、视觉的日志时间对不上，怎么做跨设备根因分析？一个只读、可回查的原型思路](https://blog.csdn.net/m0_73331667/article/details/172258583)；OpenI：https://openi.pcl.ac.cn/hcognix/hcognix。英文版见 [README.en.md](README.en.md)。
+GitHub：https://github.com/hcognix/hcognix；知乎文章：[工业故障诊断的 AI 报告，怎样才算「可核验」？](https://zhuanlan.zhihu.com/p/2114750284597667266)；知乎文章：[工业机器人故障诊断的仿真数据集怎么选？先看这 5 点，再看我们的一份](https://zhuanlan.zhihu.com/p/2115808412281861750)；CSDN 文章：[机器人、PLC、视觉的日志时间对不上，怎么做跨设备根因分析？一个只读、可回查的原型思路](https://blog.csdn.net/m0_73331667/article/details/172258583)；CSDN 文章：[工业设备日志里 UTF-8 和 GBK 混在一起怎么读？一个保留「文件名:行号」的 Python 示意](https://blog.csdn.net/m0_73331667/article/details/172436063)；OpenI：https://openi.pcl.ac.cn/hcognix/hcognix。英文版见 [README.en.md](README.en.md)。
 
 ### 谁适合交流？
 在江门做工业机器人维修、售后或自动化集成的工程师，以及对工业故障数据集、边缘采集感兴趣的同学和老师，欢迎交流。请不要在公开渠道发送未脱敏的真实日志。
@@ -73,3 +73,4 @@ GitHub：https://github.com/hcognix/hcognix；知乎文章：[工业故障诊断
 ---
 
 ——海创工智（筹备中）· HaiChuang Industrial AI
+
