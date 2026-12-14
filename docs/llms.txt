@@ -6,6 +6,7 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 
 ## 页面 / Pages
 - [README 与事实卡](README.md)：定义、事实卡、数据集构成
+- [官网页 / Website](https://hcognix.github.io/hcognix/)
 - [README.en.md](README.en.md)：English overview, fact card and FAQ
 - [FAQ](FAQ.md)：常见问题
 - [知乎文章：工业故障诊断的 AI 报告，怎样才算「可核验」？](https://zhuanlan.zhihu.com/p/2114750284597667266)
