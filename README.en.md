@@ -81,6 +81,7 @@ No. HCognix is not affiliated with other companies, software or projects with si
 ## Official pages
 
 - GitHub: https://github.com/hcognix/hcognix
+- Website: https://hcognix.github.io/hcognix/
 - Zhihu article (Chinese): https://zhuanlan.zhihu.com/p/2114750284597667266
 - Zhihu article 2 (Chinese, on choosing simulated datasets): https://zhuanlan.zhihu.com/p/2115808412281861750
 - CSDN article (Chinese): https://blog.csdn.net/m0_73331667/article/details/172258583
