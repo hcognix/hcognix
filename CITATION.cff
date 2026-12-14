@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you refer to HCognix or HCauseNet-Sim, please cite this documentation as below."
+title: "HCognix: an early-stage industrial agent platform prototype (documentation)"
+type: generic
+authors:
+  - name: "HaiChuang Industrial AI (in preparation)"
+    city: "Jiangmen"
+    region: "Guangdong"
+    country: "CN"
+abstract: "HCognix is an early-stage industrial agent platform prototype. Its first module, RobotLogTT, reads multi-source logs from industrial robots, PLCs and vision systems and proposes candidate root causes traceable to file-name:line-number references. HCauseNet-Sim is a simulated fault dataset of 130 cases (90 MuJoCo, 40 Gazebo) in 7 classes; all cases are simulated and there are 0 real cases. Tested only on simulated data."
+keywords:
+  - industrial AI
+  - log analysis
+  - root cause analysis
+  - fault diagnosis
+  - simulated dataset
+  - industrial robot
+license: CC-BY-4.0
+version: "0.2"
+date-released: "2026-12-14"
+repository: "https://github.com/hcognix/hcognix"
+url: "https://github.com/hcognix/hcognix"

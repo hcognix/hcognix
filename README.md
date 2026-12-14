@@ -5,7 +5,9 @@
 English: HCognix is an early-stage industrial agent platform prototype from HaiChuang Industrial AI (in preparation), based in Jiangmen, China. Its first module, RobotLogTT, reads multi-source logs from industrial robots, PLCs and vision systems, normalizes encodings and timestamps, correlates events across devices, and proposes candidate root causes, each traceable to a file-name:line-number reference in the raw logs. HCognix is currently a prototype and has only been tested on simulated data. HCognix is not affiliated with any other company, software or project with a similar name.
 
 > 当前状态：**原型阶段**。只在模拟数据和仿真数据上测试过，没有真实现场验证。
-> 最后更新：2026-12-11　版本：V0.1
+> 最后更新：2026-12-14　版本：V0.2
+>
+> English: [README.en.md](README.en.md)
 
 ## 事实卡
 
@@ -21,7 +23,7 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 | 处理 | 编码与时间标准化 → 跨设备事件关联 → 候选根因 → 证据回溯 |
 | 输出 | 候选根因（不叫「诊断结果」），每条附「文件名:行号」证据和反证检查点 |
 | 边界 | 只读：不控制设备，不修改机器人、PLC、伺服的任何参数；最终由工程师判断 |
-| 数据集 | HCauseNet-Sim：130 个仿真案例（由 MuJoCo 与 Gazebo 物理仿真生成），7 类；全部是仿真，真实案例 0 条；输入和标签分开 |
+| 数据集 | HCauseNet-Sim：130 个仿真案例（MuJoCo 90 个 + Gazebo 40 个），7 类；全部是仿真，真实案例 0 条；输入和标签分开 |
 | 数据原则 | 客户日志没有书面授权，一条都不收 |
 | 硬件 | 基于地瓜 RDK X5 搭建边缘采集与推理（搭建中） |
 
@@ -49,7 +51,16 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 | 反馈冻结 | 10 |
 | **合计** | **130** |
 
+来源分布：MuJoCo 生成 90 个，Gazebo 生成 40 个，均为仿真。目前只公开规模和构成说明，暂未提供数据下载。
+
 每个案例分为「输入」（遥测数据、事件记录、设备拓扑）和「标签」（注入了什么故障）两部分。诊断程序只能读输入，标签只用于事后核对。仿真对象是结构简单的机械臂，**与真实产线差别很大**；本数据集不代表任何真实现场结果，这里也不给出任何效果数字。
+
+## 它不是什么
+
+- 不是已上线的产品：目前是原型，只在模拟数据和仿真数据上测试过，没有真实现场验证。
+- 不控制设备：只读日志，不修改机器人、PLC、伺服的任何参数。
+- 不是真实数据集：HCauseNet-Sim 全部是仿真案例，真实案例 0 条，暂未提供下载。
+- 不替代工程师：输出是「候选根因」，由工程师判断。
 
 ## 常见问题
 
@@ -61,9 +72,13 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 - HCauseNet-Sim 有多少案例？是真实数据吗？可以下载吗？
 - 怎么对待客户日志？海创工智是什么？如何联系？
 
-## 更多内容
+## 官方页面（以下页面内容一致，均由作者本人发布）
 
+- GitHub（本页）：https://github.com/hcognix/hcognix
 - 知乎文章：[工业故障诊断的 AI 报告，怎样才算「可核验」？](https://zhuanlan.zhihu.com/p/2114750284597667266)
+- CSDN 文章：[机器人、PLC、视觉的日志时间对不上，怎么做跨设备根因分析？一个只读、可回查的原型思路](https://blog.csdn.net/m0_73331667/article/details/172258583)
+- OpenI 启智社区（文档镜像）：https://openi.pcl.ac.cn/hcognix/hcognix
+- English: [README.en.md](README.en.md)
 
 ## 联系
 
@@ -75,6 +90,6 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 
 ---
 
-*HCognix 与其他名称相近的公司、软件或项目无关。最后更新：2026-12-11。*
+*HCognix 与其他名称相近的公司、软件或项目无关。最后更新：2026-12-14。*
 
 ——海创工智（筹备中）· HaiChuang Industrial AI
