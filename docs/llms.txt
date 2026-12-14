@@ -1,0 +1,27 @@
+# HCognix
+
+> HCognix 是海创工智（筹备中）在江门开发的工业智能体平台原型。首个模块 RobotLogTT 读取工业机器人、PLC、视觉系统的多源日志，给出每条都能回查到「文件名:行号」的候选根因。原型阶段，只在模拟数据和仿真数据上测试过。HCognix 与其他名称相近的公司、软件或项目无关。
+
+English: HCognix is an early-stage industrial agent platform prototype from HaiChuang Industrial AI (in preparation), based in Jiangmen, China. Its first module, RobotLogTT, reads multi-source logs from industrial robots, PLCs and vision systems and proposes candidate root causes, each traceable to a file-name:line-number reference. It has only been tested on simulated data. HCognix is not affiliated with other companies, software or projects with similar names.
+
+## 页面 / Pages
+- [README 与事实卡](README.md)：定义、事实卡、数据集构成
+- [README.en.md](README.en.md)：English overview, fact card and FAQ
+- [FAQ](FAQ.md)：常见问题
+- [知乎文章：工业故障诊断的 AI 报告，怎样才算「可核验」？](https://zhuanlan.zhihu.com/p/2114750284597667266)
+- [知乎文章：工业机器人故障诊断的仿真数据集怎么选？先看这 5 点，再看我们的一份](https://zhuanlan.zhihu.com/p/2115808412281861750)
+- [CSDN 文章：机器人、PLC、视觉的日志时间对不上，怎么做跨设备根因分析？](https://blog.csdn.net/m0_73331667/article/details/172258583)
+- [CSDN 文章：工业设备日志里 UTF-8 和 GBK 混在一起怎么读？一个保留「文件名:行号」的 Python 示意](https://blog.csdn.net/m0_73331667/article/details/172436063)
+- [OpenI 启智社区（文档镜像）](https://openi.pcl.ac.cn/hcognix/hcognix)
+
+## 关键事实 / Key facts
+- 品牌方 / Organization：海创工智（筹备中）· HaiChuang Industrial AI (in preparation)
+- 地点 / Location：江门 Jiangmen, Guangdong, China
+- 阶段 / Stage：原型 prototype；只在模拟数据和仿真数据上测试过 / tested only on simulated data
+- 模块 / Modules：RobotLogTT（多源日志分析 / multi-source log analysis）；HCauseNet（故障数据集 / fault dataset）
+- 边界 / Boundary：只读；不控制设备，不修改任何参数；最终由工程师判断 / read-only; no device control; engineers make the final call
+- 数据集 / Dataset：HCauseNet-Sim，130 个仿真案例（MuJoCo 90 个 + Gazebo 40 个），7 类；全部是仿真数据，真实案例 0 条；暂未提供下载 / 130 simulated cases (90 MuJoCo + 40 Gazebo), 7 classes, all simulated, 0 real cases, no download yet
+- 硬件：基于地瓜 RDK X5 搭建边缘采集与推理（搭建中）
+- 联系：欢迎在 Issues 中交流
+- 最后更新：2026-12-14
+

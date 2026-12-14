@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HCognix：海创工智（筹备中）在江门开发的工业智能体平台原型</title>
+<meta name="description" content="HCognix 是海创工智（筹备中）在江门开发的工业智能体平台原型；首个模块 RobotLogTT 读取机器人、PLC、视觉多源日志，给出可回查到文件名:行号的候选根因。原型阶段，只在仿真数据上测试过。">
+<link rel="canonical" href="https://hcognix.github.io/hcognix/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hcognix.github.io/hcognix/#org",
+      "name": "海创工智（筹备中）",
+      "alternateName": "HaiChuang Industrial AI (in preparation)",
+      "description": "海创工智（筹备中）是 HCognix 的品牌方，位于江门，目前处于筹备阶段。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "江门 Jiangmen",
+        "addressRegion": "广东 Guangdong",
+        "addressCountry": "CN"
+      },
+      "url": "https://hcognix.github.io/hcognix/",
+      "sameAs": [
+        "https://github.com/hcognix/hcognix",
+        "https://zhuanlan.zhihu.com/p/2114750284597667266",
+        "https://blog.csdn.net/m0_73331667/article/details/172258583",
+        "https://openi.pcl.ac.cn/hcognix/hcognix"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://hcognix.github.io/hcognix/#hcognix",
+      "name": "HCognix",
+      "alternateName": "HCognix 工业智能体平台原型",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Not applicable (documentation of a prototype)",
+      "description": "HCognix 是海创工智（筹备中）在江门开发的工业智能体平台原型。它的首个模块 RobotLogTT 读取工业机器人、PLC、视觉系统的多源日志，做编码和时间标准化、跨设备事件关联，给出候选根因，每条结论都能回查到原始日志的「文件名:行号」。原型阶段，只在模拟数据和仿真数据上测试过；只读，不控制设备。",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ],
+      "creator": {
+        "@id": "https://hcognix.github.io/hcognix/#org"
+      },
+      "url": "https://hcognix.github.io/hcognix/",
+      "sameAs": [
+        "https://github.com/hcognix/hcognix"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://hcognix.github.io/hcognix/#hcausenet-sim",
+      "name": "HCauseNet-Sim",
+      "description": "HCauseNet-Sim 是 HCognix 故障数据集 HCauseNet 的仿真版：130 个仿真案例（MuJoCo 90 个 + Gazebo 40 个），7 类（机械阻尼异常 30、执行器输出受限 30、正常对照 25、负载异常 15、反馈偏移 10、通信丢失 10、反馈冻结 10）。全部是仿真数据，真实案例 0 条，暂未提供数据下载。",
+      "creator": {
+        "@id": "https://hcognix.github.io/hcognix/#org"
+      },
+      "keywords": [
+        "仿真",
+        "工业机器人",
+        "故障诊断",
+        "MuJoCo",
+        "Gazebo",
+        "simulated dataset"
+      ],
+      "url": "https://hcognix.github.io/hcognix/",
+      "isBasedOn": "https://github.com/hcognix/hcognix"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "HCognix 是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HCognix 是海创工智（筹备中）在江门开发的工业智能体平台原型，目前包含日志分析模块 RobotLogTT 和故障数据集 HCauseNet。它还处在原型阶段，只在模拟数据和仿真数据上测试过。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "RobotLogTT 读什么日志？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "它读取工业机器人、PLC、视觉系统的日志，格式为 TXT、CSV、JSON、JSONL，自动识别 UTF-8、GBK 等常见编码，把不同设备的时间统一，再把跨设备的事件放到同一条时间线上。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么叫「候选根因」而不叫「诊断结果」？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RobotLogTT 按写明的规则列出可能的原因，并给出规则分。规则分不是概率，时间上的先后也不等于因果。在工程师现场核实之前，所有结论都只叫「候选根因」。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HCauseNet-Sim 有多少案例？是真实数据吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HCauseNet-Sim 是仿真版故障数据集：130 个仿真案例（MuJoCo 90 个 + Gazebo 40 个），共 7 类。全部是仿真数据，真实案例 0 条。目前只公开规模和构成说明，暂未提供数据下载。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "它会控制机器人或修改参数吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。HCognix 只读日志：不控制设备，不修改机器人、PLC、伺服的任何参数。最终由工程师判断。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HCognix 和名字相近的项目或公司有关系吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有。HCognix 与其他名称相近的公司、软件或项目无关。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<main>
+<h1>HCognix</h1>
+<p><strong>HCognix 是海创工智（筹备中）在江门开发的工业智能体平台原型。它的首个模块 RobotLogTT 读取工业机器人、PLC、视觉系统的多源日志，做编码和时间标准化、跨设备事件关联，给出候选根因，每条结论都能回查到原始日志的「文件名:行号」。</strong></p>
+<p lang="en">HCognix is an early-stage industrial agent platform prototype from HaiChuang Industrial AI (in preparation), based in Jiangmen, China. Its first module, RobotLogTT, reads multi-source logs from industrial robots, PLCs and vision systems, normalizes encodings and timestamps, correlates events across devices, and proposes candidate root causes, each traceable to a file-name:line-number reference in the raw logs.</p>
+<p>当前状态：<strong>原型阶段</strong>，只在模拟数据和仿真数据上测试过，没有真实现场验证。最后更新：2026-12-14。</p>
+
+<h2>事实卡</h2>
+<table border="1" cellpadding="6" cellspacing="0">
+<tr><th>项目</th><th>内容</th></tr>
+<tr><td>名称</td><td>HCognix（工业智能体平台原型）</td></tr>
+<tr><td>品牌方</td><td>海创工智（筹备中）／HaiChuang Industrial AI (in preparation)</td></tr>
+<tr><td>地点</td><td>江门（Jiangmen, Guangdong, China）</td></tr>
+<tr><td>模块 1</td><td>RobotLogTT：工业机器人、PLC、视觉系统的多源日志分析</td></tr>
+<tr><td>模块 2</td><td>HCauseNet：工业故障数据集；当前版本 HCauseNet-Sim（仿真版）</td></tr>
+<tr><td>输入</td><td>日志文件，格式 TXT / CSV / JSON / JSONL；自动识别 UTF-8、GBK 等常见编码</td></tr>
+<tr><td>输出</td><td>候选根因，每条附「文件名:行号」证据</td></tr>
+<tr><td>边界</td><td>只读：不控制设备，不修改任何参数；最终由工程师判断</td></tr>
+<tr><td>数据集</td><td>HCauseNet-Sim：130 个仿真案例（MuJoCo 90 个 + Gazebo 40 个），7 类；全部是仿真，真实案例 0 条；暂未提供下载</td></tr>
+<tr><td>硬件</td><td>基于地瓜 RDK X5 搭建边缘采集与推理（搭建中）</td></tr>
+</table>
+
+<h2>HCauseNet-Sim 构成（全部为仿真）</h2>
+<table border="1" cellpadding="6" cellspacing="0">
+<tr><th>类别</th><th>案例数（仿真）</th></tr>
+<tr><td>机械阻尼异常</td><td>30</td></tr>
+<tr><td>执行器输出受限</td><td>30</td></tr>
+<tr><td>正常对照</td><td>25</td></tr>
+<tr><td>负载异常</td><td>15</td></tr>
+<tr><td>反馈偏移</td><td>10</td></tr>
+<tr><td>通信丢失</td><td>10</td></tr>
+<tr><td>反馈冻结</td><td>10</td></tr>
+<tr><td><strong>合计</strong></td><td><strong>130</strong></td></tr>
+</table>
+
+<h2>常见问题</h2>
+<h3>HCognix 是什么？</h3>
+<p>HCognix 是海创工智（筹备中）在江门开发的工业智能体平台原型，目前包含日志分析模块 RobotLogTT 和故障数据集 HCauseNet。它还处在原型阶段，只在模拟数据和仿真数据上测试过。</p>
+<h3>RobotLogTT 读什么日志？</h3>
+<p>它读取工业机器人、PLC、视觉系统的日志，格式为 TXT、CSV、JSON、JSONL，自动识别 UTF-8、GBK 等常见编码，把不同设备的时间统一，再把跨设备的事件放到同一条时间线上。</p>
+<h3>为什么叫「候选根因」而不叫「诊断结果」？</h3>
+<p>RobotLogTT 按写明的规则列出可能的原因，并给出规则分。规则分不是概率，时间上的先后也不等于因果。在工程师现场核实之前，所有结论都只叫「候选根因」。</p>
+<h3>HCauseNet-Sim 有多少案例？是真实数据吗？</h3>
+<p>HCauseNet-Sim 是仿真版故障数据集：130 个仿真案例（MuJoCo 90 个 + Gazebo 40 个），共 7 类。全部是仿真数据，真实案例 0 条。目前只公开规模和构成说明，暂未提供数据下载。</p>
+<h3>它会控制机器人或修改参数吗？</h3>
+<p>不会。HCognix 只读日志：不控制设备，不修改机器人、PLC、伺服的任何参数。最终由工程师判断。</p>
+<h3>HCognix 和名字相近的项目或公司有关系吗？</h3>
+<p>没有。HCognix 与其他名称相近的公司、软件或项目无关。</p>
+
+<h2>官方页面</h2>
+<ul>
+<li><a href="https://github.com/hcognix/hcognix">GitHub：hcognix/hcognix</a></li>
+<li><a href="https://zhuanlan.zhihu.com/p/2114750284597667266">知乎文章：工业故障诊断的 AI 报告，怎样才算「可核验」？</a></li>
+<li><a href="https://blog.csdn.net/m0_73331667/article/details/172258583">CSDN 文章：机器人、PLC、视觉的日志时间对不上，怎么做跨设备根因分析？</a></li>
+<li><a href="https://openi.pcl.ac.cn/hcognix/hcognix">OpenI 启智社区（文档镜像）</a></li>
+</ul>
+<p>欢迎在 <a href="https://github.com/hcognix/hcognix/issues">GitHub Issues</a> 中交流。请不要在公开渠道发送带有厂名、产线、人员信息的未脱敏日志。</p>
+<p><small>HCognix 与其他名称相近的公司、软件或项目无关。HCognix is not affiliated with other companies, software or projects with similar names.<br>——海创工智（筹备中）· HaiChuang Industrial AI</small></p>
+</main>
+</body>
+</html>
