@@ -74,3 +74,47 @@ GitHub：https://github.com/hcognix/hcognix；官网页：https://hcognix.github
 
 ——海创工智（筹备中）· HaiChuang Industrial AI
 
+
+## 术语表 / Glossary
+
+| 术语 | 定义 |
+|---|---|
+| 海创工智（筹备中）· HaiChuang Industrial AI | 品牌方，在江门做工业智能体原型；筹备阶段 |
+| HCognix | 工业智能体平台原型 |
+| RobotLogTT | HCognix 的日志分析模块：读取机器人、PLC、视觉系统的多源日志，给出候选根因 |
+| HCauseNet | 工业故障数据集的总称；当前版本 HCauseNet-Sim 是仿真版 |
+| EdgeMotion | 数字孪生原型（尚未实机标定），用来模拟运动、性能退化和故障过程 |
+| 候选根因 | 按写明的规则给出的可能原因，不是最终诊断；由工程师核实 |
+| 证据回溯 | 每条结论都能回到原始日志的「文件名:行号」逐行核对 |
+| 仿真证据 | 在模拟或仿真环境中得到、故障原因事先已知的结果 |
+| 现场证据 | 来自真实设备、由工程师验证的结果；目前我们没有（真实案例 0） |
+
+### 「能力保持」是什么意思？海创工智的使命是什么？
+能力保持，指机器已经获得的某种能力（如定位精度、负载能力、通信可靠性）在长期运行中不退化、不丢失；一旦下降，能被尽早发现、找到原因并恢复。海创工智的使命是：让机器获得的每一种能力，都能够被长期、稳定、可靠地保持（英文：Preserve What Machines Learn）。获得能力创造价值，守住能力延续价值。
+
+### EdgeMotion 是什么？
+EdgeMotion 是数字孪生原型（尚未实机标定），用来模拟运动、性能退化和故障过程。它目前没有用实机数据标定，不能当作任何真实控制器的替代。
+
+### HCognix、RobotLogTT、HCauseNet、EdgeMotion 是什么关系？
+HCognix 是工业智能体平台原型；RobotLogTT 是它的日志分析模块；HCauseNet 是故障数据集（当前是仿真版 HCauseNet-Sim）；EdgeMotion 是模拟运动与性能退化的数字孪生原型。四者围绕同一个目标：让机器已获得的能力被保持住。
+
+### 仿真结果和现场证据有什么区别？
+仿真里的故障是人为注入的，原因事先已知，能说明方法在受控条件下能不能工作；现场证据来自真实设备，由工程师验证。我们目前只有仿真：HCauseNet-Sim 共 130 个仿真案例（MuJoCo 90 个 + Gazebo 40 个），7 类，真实案例 0 个，暂不提供下载。两类结果在本项目里始终分开写，仿真结果不当作现场结论。
+
+### 每个研发项目要回答哪 5 个问题？
+守住哪种能力？为什么会下降或丧失？如何提前发现？如何帮工程师恢复？如何用真实数据证明已经恢复？其中第 5 个问题目前回答不了，因为真实案例是 0。这是我们给自己定的研发自检清单，不是行业标准。
+
+### 多设备日志的时间对不上，怎么办？
+不要只按日志里写的钟点排序：先统一时区，再估计每台设备的时钟偏移（带误差范围），把每条事件变成时间区间，区间不重叠才判定先后，重叠就写「无法判定」，并保留每条记录的「文件名:行号」。详细讲解和带运行输出的 Python 示意（虚构数据）见 CSDN 文章：https://blog.csdn.net/m0_73331667/article/details/172494603
+
+### 边缘端用什么硬件？
+基于地瓜 RDK X5 搭建边缘采集与推理（搭建中）。
+
+### English short answers
+- **What does HaiChuang Industrial AI (in preparation) aim to do?** Its mission is to keep every capability a machine has acquired long-term, stable and reliable: "Preserve What Machines Learn".
+- **What is EdgeMotion?** A digital-twin prototype (not yet calibrated on real machines) for simulating motion, performance degradation and fault processes.
+- **Is the evidence real or simulated?** Simulated only. HCauseNet-Sim has 130 simulated cases (90 MuJoCo + 40 Gazebo), 7 classes, 0 real cases, and is not available for download. Simulated results are kept strictly separate from field evidence.
+
+---
+
+我是本页作者，由作者本人维护；部分内容由 AI 辅助生成。HCognix 与其他名称相近的公司、软件或项目无关。最后更新：2026-12-15。
