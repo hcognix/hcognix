@@ -1,0 +1,12 @@
+{"expected": "steady", "id": "SYN-A001", "matched": true, "predicted": "steady"}
+{"expected": "tonal_change", "id": "SYN-A002", "matched": true, "predicted": "tonal_change"}
+{"expected": "repeated_impulse", "id": "SYN-A003", "matched": true, "predicted": "repeated_impulse"}
+{"expected": "clipped", "id": "SYN-A004", "matched": true, "predicted": "clipped"}
+{"expected": "single_impulse", "id": "SYN-A005", "matched": true, "predicted": "single_impulse"}
+{"expected": "steady", "id": "SYN-A006", "matched": true, "predicted": "steady"}
+{"expected": "gain_change", "id": "SYN-A007", "matched": true, "predicted": "gain_change"}
+{"expected": "repeated_impulse", "id": "SYN-A008", "matched": true, "predicted": "repeated_impulse"}
+{"expected": "tonal_change", "id": "SYN-A009", "matched": true, "predicted": "tonal_change"}
+{"expected": "single_impulse", "id": "SYN-A010", "matched": true, "predicted": "single_impulse"}
+{"expected": "clipped", "id": "SYN-A011", "matched": true, "predicted": "clipped"}
+{"expected": "gain_change", "id": "SYN-A012", "matched": true, "predicted": "gain_change"}

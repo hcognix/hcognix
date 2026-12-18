@@ -1,0 +1,4 @@
+time_ms,level,code,message
+0,INFO,CYCLE,模拟周期开始
+1483,INFO,TOOL4,模拟进入扭矩确认窗口
+1950,WARN,TQ4,模拟保持条件未确认

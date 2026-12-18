@@ -3,7 +3,7 @@
 **HCognix is an early-stage industrial agent platform prototype from HaiChuang Industrial AI (in preparation), based in Jiangmen, Guangdong, China.** Its first module, **RobotLogTT**, reads multi-source logs from industrial robots, PLCs and vision systems, normalizes encodings and timestamps, correlates events across devices, and proposes **candidate root causes**. Every conclusion is traceable to a file-name:line-number reference in the raw logs.
 
 > Status: **prototype**. Tested only on simulated data; no validation on real production sites.
-> Last updated: 2026-12-14. Version: V0.2. Chinese version: [README.md](README.md)
+> Last updated: 2026-12-18. Version: V0.2. Chinese version: [README.md](README.md)
 
 ## Fact card
 
@@ -45,6 +45,12 @@ Limits: tested only on simulated data; rules are hand-written with limited cover
 | **Total** | **130** |
 
 Source split: 90 cases generated with MuJoCo and 40 with Gazebo. The simulated object is a simple robot arm and differs greatly from a real production line. This dataset represents no real-site result, and no performance figure is given here.
+
+## HCognix 2.3 offline trial
+
+[HCognix 2.3](HCognix-2.3/README.md) (2026-12-18, offline trial) is the HaiChuang industrial troubleshooting workbench. One work order shows a motion-controller simulation report, sound changes, and alarm logs: it marks events worth a look, then an engineer cites evidence, records counter-evidence, and notes the next step. The page runs on the local machine, does not call a model, and has no device-write interface. It is for technical exchange, teaching, and offline review of redacted records.
+
+Open [HCognix-2.3.html](HCognix-2.3/HCognix-2.3.html) in a desktop browser. Python, an API key, a GPU, and a startup script are not required. Material formats and reproduction commands are in [HCognix-2.3/README.md](HCognix-2.3/README.md) (Chinese).
 
 ## FAQ
 

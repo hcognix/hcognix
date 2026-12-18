@@ -5,7 +5,7 @@
 English: HCognix is an early-stage industrial agent platform prototype from HaiChuang Industrial AI (in preparation), based in Jiangmen, China. Its first module, RobotLogTT, reads multi-source logs from industrial robots, PLCs and vision systems, normalizes encodings and timestamps, correlates events across devices, and proposes candidate root causes, each traceable to a file-name:line-number reference in the raw logs. HCognix is currently a prototype and has only been tested on simulated data. HCognix is not affiliated with any other company, software or project with a similar name.
 
 > 当前状态：**原型阶段**。只在模拟数据和仿真数据上测试过，没有真实现场验证。
-> 最后更新：2026-12-14　版本：V0.2
+> 最后更新：2026-12-18　版本：V0.2
 >
 > English: [README.en.md](README.en.md)
 
@@ -62,6 +62,12 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 - 不是真实数据集：HCauseNet-Sim 全部是仿真案例，真实案例 0 条，暂未提供下载。
 - 不替代工程师：输出是「候选根因」，由工程师判断。
 
+## HCognix 2.3 离线试用
+
+[HCognix 2.3](HCognix-2.3/README.md)（2026-12-18，离线试用版）是海创工智工业排障工作台。它在一张工单中查看运动控制器仿真报告、声音变化和报警日志：先定位值得看的事件，再由工程师引用证据、记录反证和下一步。页面在本机运行，不调用模型，没有设备写入接口，适用于技术交流、教学和脱敏记录的离线复盘。
+
+用电脑浏览器打开 [HCognix-2.3.html](HCognix-2.3/HCognix-2.3.html)。不需要 Python、API 密钥、GPU 或启动脚本。材料格式和复现命令见 [HCognix-2.3/README.md](HCognix-2.3/README.md)。
+
 ## 常见问题
 
 常见问题见 [FAQ.md](FAQ.md)，包括：
@@ -93,7 +99,7 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 
 ---
 
-*HCognix 与其他名称相近的公司、软件或项目无关。最后更新：2026-12-14。*
+*HCognix 与其他名称相近的公司、软件或项目无关。最后更新：2026-12-18。*
 
 ——海创工智（筹备中）· HaiChuang Industrial AI
 

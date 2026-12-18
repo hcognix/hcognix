@@ -1,0 +1,1 @@
+{"durationSec": 11.0, "events": [{"end": 11.0, "kind": "窄带音调变化", "start": 4.3}], "id": "SYN-A002", "issues": [], "observation": "tonal_change", "observationZh": "窄带音调变化", "quality": "pass", "schema": "hcognix.audio/1", "sha256": "9b1900e878ab424df2e1cf164d642c904c54d4458d5a15658fd98e12c34a4924", "source": "synthetic"}

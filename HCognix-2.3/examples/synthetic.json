@@ -1,0 +1,1 @@
+{"source_type":"synthetic","project":"HCX-DEMO","task":"已确认人员安全。分析同工位两个通信事件，时钟未核对；只输出候选解释和证据缺口。","evidence":[{"id":"E1","text":"模拟网络链路中断"},{"id":"E2","text":"模拟机器人通信超时"}]}

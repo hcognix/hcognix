@@ -1,0 +1,11 @@
+{
+  "mode": "offline_preview",
+  "model_called": false,
+  "model_target": "gpt-6.3-astra",
+  "channel": "openai",
+  "evidence_ids": [
+    "E1",
+    "E2"
+  ],
+  "note": "未推理，仅预检；在线需管理员逐单批准"
+}
