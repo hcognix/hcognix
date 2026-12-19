@@ -5,9 +5,17 @@
 English: HCognix is an early-stage industrial agent platform prototype from HaiChuang Industrial AI (in preparation), based in Jiangmen, China. Its first module, RobotLogTT, reads multi-source logs from industrial robots, PLCs and vision systems, normalizes encodings and timestamps, correlates events across devices, and proposes candidate root causes, each traceable to a file-name:line-number reference in the raw logs. HCognix is currently a prototype and has only been tested on simulated data. HCognix is not affiliated with any other company, software or project with a similar name.
 
 > 当前状态：**原型阶段**。只在模拟数据和仿真数据上测试过，没有真实现场验证。
-> 最后更新：2026-12-14　版本：V0.2
+> 文档更新：2026-12-19｜当前工程试用版：**HCognix 2.4**。
 >
 > English: [README.en.md](README.en.md)
+
+## 自动拧紧工位停机，机器人和 PLC 的报警先查哪条？
+
+HCognix（海创工智）是面向设备维护和自动化售后的工业故障分析原型。RobotLogTT 把机器人、PLC 和视觉系统的日志排到同一条时间线上，给出排查线索。每条线索都能回到原始日志的「文件名:行号」。设备时钟没对齐，或只有一条报警时，不能凭先后顺序认定故障原因。
+
+[查看自动拧紧工位仿真案例](https://hcognix-industrial-ai.safeheart5.chatgpt.site/hc-ops)。案例用的是仿真数据，尚未在真实产线验证；工具只读，不控制设备，也不替代工程师判断。
+
+做设备维护、自动化售后或品质的朋友，欢迎在 Issues 分享：遇到类似停机，你第一步会找哪条记录？请只描述场景，不要上传客户日志。
 
 ## 事实卡
 
@@ -16,7 +24,7 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 | 名称 | HCognix（工业智能体平台原型） |
 | 品牌方 | 海创工智（筹备中）／HaiChuang Industrial AI（in preparation） |
 | 地点 | 江门 |
-| 阶段 | 原型；只在模拟数据和仿真数据上测试过；没有真实现场验证 |
+| 阶段 | 2.4 工程试用版；可用内置仿真案例演练单工位排障、回查首条报警原文和进行工程师复核；尚无真实产线验证 |
 | 模块 1 | RobotLogTT：工业机器人、PLC、视觉系统的多源日志分析 |
 | 模块 2 | HCauseNet：工业故障数据集；当前版本 HCauseNet-Sim（仿真版） |
 | 输入 | 日志文件，格式 TXT / CSV / JSON / JSONL；自动识别 UTF-8、GBK 等常见编码 |
@@ -93,7 +101,7 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 
 ---
 
-*HCognix 与其他名称相近的公司、软件或项目无关。最后更新：2026-12-14。*
+*HCognix 与其他名称相近的公司、软件或项目无关。文档更新：2026-12-19。*
 
 ——海创工智（筹备中）· HaiChuang Industrial AI
 
