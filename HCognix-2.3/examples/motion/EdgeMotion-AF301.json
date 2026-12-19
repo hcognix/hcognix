@@ -1,0 +1,154 @@
+{
+  "schema": "edgemotion.review/3.1",
+  "model": "cascade2-v1",
+  "version": "3.1.0",
+  "format": "axisflow",
+  "source": "simulation",
+  "asset": "AxisFlow-XYZ-SIM",
+  "dt": 0.001,
+  "n": 1963,
+  "run": "slip",
+  "calRun": "calibration",
+  "calFrames": 13715,
+  "startTick": "0",
+  "hardwareValidated": false,
+  "axes": [
+    {
+      "name": "X",
+      "id": "1",
+      "threshold": 0.08,
+      "hold": 3,
+      "baseline": 0.1685306034207231,
+      "rmse": 0.0009114602338323129,
+      "rmseInRange": 0.0009114602338323129,
+      "peak": 0.0027454463658926898,
+      "peakIndex": 703,
+      "atSec": 0.7030000000000001,
+      "improvement": 99.45917227178204,
+      "beyond": 0,
+      "excessSpeed": 0,
+      "nonzeroStatus": 1,
+      "statusCount": 1,
+      "coverage": 1,
+      "intervals": [],
+      "ranges": [],
+      "statusEvents": [
+        {
+          "first": 1962,
+          "last": 1962,
+          "peakAt": 1962,
+          "peak": 1
+        }
+      ],
+      "model": {
+        "delay": 0,
+        "ratio": 2.0407037971603,
+        "tauSec": 0.0020407037971603,
+        "fitRmse": 0.0005141018957557241,
+        "boundary": false,
+        "lo": 20,
+        "hi": 270,
+        "vmax": 230.0000000000182
+      }
+    },
+    {
+      "name": "Y",
+      "id": "2",
+      "threshold": 0.08,
+      "hold": 3,
+      "baseline": 0.10482076145784848,
+      "rmse": 0.0006185632152499533,
+      "rmseInRange": 0.0006185632152499533,
+      "peak": 0.0017685966505247563,
+      "peakIndex": 429,
+      "atSec": 0.429,
+      "improvement": 99.40988482944888,
+      "beyond": 0,
+      "excessSpeed": 0,
+      "nonzeroStatus": 1,
+      "statusCount": 1,
+      "coverage": 1,
+      "intervals": [],
+      "ranges": [],
+      "statusEvents": [
+        {
+          "first": 1962,
+          "last": 1962,
+          "peakAt": 1962,
+          "peak": 1
+        }
+      ],
+      "model": {
+        "delay": 0,
+        "ratio": 2.2360719879221467,
+        "tauSec": 0.002236071987922147,
+        "fitRmse": 0.0006009311062828032,
+        "boundary": false,
+        "lo": 20,
+        "hi": 170,
+        "vmax": 229.99999999998977
+      }
+    },
+    {
+      "name": "Z",
+      "id": "3",
+      "threshold": 0.08,
+      "hold": 3,
+      "baseline": 0.07000603791003626,
+      "rmse": 0.0002205495242389433,
+      "rmseInRange": 0.0002205495242389433,
+      "peak": 0.0006653768444717656,
+      "peakIndex": 1312,
+      "atSec": 1.312,
+      "improvement": 99.68495642544096,
+      "beyond": 0,
+      "excessSpeed": 0,
+      "nonzeroStatus": 1,
+      "statusCount": 1,
+      "coverage": 1,
+      "intervals": [],
+      "ranges": [],
+      "statusEvents": [
+        {
+          "first": 1962,
+          "last": 1962,
+          "peakAt": 1962,
+          "peak": 1
+        }
+      ],
+      "model": {
+        "delay": 0,
+        "ratio": 1.5584865801973629,
+        "tauSec": 0.0015584865801973628,
+        "fitRmse": 0.00026675412548906284,
+        "boundary": false,
+        "lo": 5,
+        "hi": 35,
+        "vmax": 100.00000000000142
+      }
+    }
+  ],
+  "summary": {
+    "problems": 0,
+    "outsideFrames": 0,
+    "flags": 1,
+    "station": [
+      {
+        "frame": 1962,
+        "sec": 1.962,
+        "code": 301,
+        "step": 4,
+        "torque": 0.552
+      }
+    ],
+    "weak": []
+  },
+  "units": {
+    "position": "mm",
+    "time": "s",
+    "speed": "mm/s",
+    "torque": "N·m",
+    "frameIndex": "0-based inclusive"
+  },
+  "limits": "只读模型复核。阈值为复核规则。候选原因与安全结论需独立验证。"
+}

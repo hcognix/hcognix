@@ -1,0 +1,39 @@
+test_budget (test_hcx.Test.test_budget) ... ok
+test_budget_persistent (test_hcx.Test.test_budget_persistent) ... ok
+test_duplicate (test_hcx.Test.test_duplicate) ... ok
+test_hazard (test_hcx.Test.test_hazard) ... ok
+test_incomplete (test_hcx.Test.test_incomplete) ... ok
+test_model (test_hcx.Test.test_model) ... ok
+test_no_key (test_hcx.Test.test_no_key) ... ok
+test_no_retry (test_hcx.Test.test_no_retry) ... ok
+test_offline (test_hcx.Test.test_offline) ... ok
+test_private (test_hcx.Test.test_private) ... ok
+test_secret (test_hcx.Test.test_secret) ... ok
+test_stop (test_hcx.Test.test_stop) ... ok
+test_ten_skills (test_hcx.Test.test_ten_skills) ... ok
+test_unapproved (test_hcx.Test.test_unapproved) ... ok
+test_unknown_ref (test_hcx.Test.test_unknown_ref) ... ok
+test_wrong_model (test_hcx.Test.test_wrong_model) ... ok
+test_bad_ref (test_router.RouterTests.test_bad_ref) ... ok
+test_env_key_selection (test_router.RouterTests.test_env_key_selection) ... ok
+test_keychain_read (test_router.RouterTests.test_keychain_read) ... ok
+test_missing_provider (test_router.RouterTests.test_missing_provider) ... ok
+test_no_redirect (test_router.RouterTests.test_no_redirect) ... ok
+test_no_retry (test_router.RouterTests.test_no_retry) ... ok
+test_offline (test_router.RouterTests.test_offline) ... ok
+test_router_request (test_router.RouterTests.test_router_request) ... ok
+test_shared_budget (test_router.RouterTests.test_shared_budget) ... ok
+test_tool_call (test_router.RouterTests.test_tool_call) ... ok
+test_transport_fixed_url (test_router.RouterTests.test_transport_fixed_url) ... ok
+test_transport_wrong_model (test_router.RouterTests.test_transport_wrong_model) ... ok
+test_truncated (test_router.RouterTests.test_truncated) ... ok
+test_unapproved (test_router.RouterTests.test_unapproved) ... ok
+test_unknown_channel (test_router.RouterTests.test_unknown_channel) ... ok
+test_versioned_model (test_router.RouterTests.test_versioned_model) ... ok
+test_wrong_model (test_router.RouterTests.test_wrong_model) ... ok
+test_wrong_provider (test_router.RouterTests.test_wrong_provider) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.194s
+
+OK
