@@ -1,0 +1,94 @@
+Target HCognix-2.4.html SHA-256 05fbd524aa68eed4c8ade682f612416cc04a97457cbc96ba8c3e5ccf9842ca7d
+Python 3.12.16 Synthetic records only. Network calls via standard test transports are disabled.
+
+--- Independent functional checks ---
+HCognix 独立离线验收 / 合成输入 / linux x64 Node v24.24.0
+HTML HCognix-2.4.html SHA-256 05fbd524aa68eed4c8ade682f612416cc04a97457cbc96ba8c3e5ccf9842ca7d
+PASS A01.1 单文件内嵌脚本摘要匹配，策略禁用网络连接
+PASS A01.2 核心与交互源码均已包含在目标 HTML 中
+PASS A02.1 仅描述时保持证据不足，禁止无依据的支持结论
+PASS A02.2 日志按输入首报，保留实际行号、逆序、重复及消息内逗号
+PASS A02.3 无时标日志不建立跨源时间关系
+PASS A02.4 否定式日志不误报通信
+PASS A02.5 风险内容只给出安全转交候选，禁止常规复核
+PASS A02.6 转交后禁止再追加常规意见，复核依据也筛查风险
+PASS A02.7 选定时钟后按 50 ms 含端点筛选，未确认时不跨源关联
+PASS A02.8 低质量声音不提供声学候选
+PASS A03.1 空白材料、标题和工位均受校验
+PASS A03.2 拒绝标准表头后的畸形行、越界时刻、301 条及超长行
+PASS A03.3 复核须引用本单真实证据，拒绝空依据及无效时间
+PASS A04.1 两张独立工单的复核、证据和导出内容互不混入
+PASS A05.1 模拟敏感字段在输入和复核均拒绝且不回显
+PASS A05.2 用户工单和恢复记录均无演示网关权限
+PASS A06.1 静态报告含工位、工单、原始行、复核代号与依据，无可执行脚本
+PASS A06.2 导出保留特殊字符语义，文本不会变成格式标签
+PASS A07.1 备份恢复重算输入，拒绝损坏份、重复单号和无效引用
+PASS A02.9 复核事件必须存在并属于所引材料，重开后保留事件引用
+PASS A02.10 结构化级别大小写、空行、CRLF、报警排行及预警计数
+PASS A02.11 含否定与独立正向记录时仍列出通信线索，单看报警码不推断原因
+PASS A03.4 不接受相近但不支持的毫秒表头或空白消息
+PASS A04.2 2.3 旧备份和新演练的标识能保留，授权声明不提升可信度
+PASS A04.3 批量运动只保留选定运行，来源保持仿真，剔除额外字段
+PASS A04.4 合成声卡恢复后仍为仿真，剔除无关元数据
+PASS A05.3 合成手机号、内网地址、示例邮箱在日志、复核和嵌套备份均被拦截且无回显
+PASS A05.4 未选运行带模拟敏感字段也拒绝整份材料
+PASS A06.3 精简摘要可离线查看且不含原文、工位、复核人、理由或自填代号
+PASS A06.4 人工转交后精简摘要和完整报告均保留安全状态
+PASS A07.2 容量边界和不支持的版本明确拒绝
+PASS A02.12 口语及英文重大风险短语均暂停常规研判
+PASS A02.13 声学基线拒绝同一录音片段自我对照
+PASS A07.3 旧版否定日志保留历史意见并提示重核，禁止按失配线索新增复核
+PASS A02.14 分散于描述和日志的风险触发时，所列证据必须来自相应材料
+PASS A02.15 外部声学文字不替代系统摘要，拒判声卡里的风险提示仍须转交
+PASS A02.16 主动标记风险覆盖常规报警，系统引用人工标记且拒绝非布尔字段
+PASS A07.4 主动转交经备份和恢复仍锁定，完整报告与精简摘要保留安全状态
+PASS A03.5 文本超限整段拒绝，边界内的标题、工位、描述、日志与复核意见完整保留
+PASS A04.5 随包合成录音作为主录音或参照时，摘要命中后保留仿真来源
+RESULT passed=40 failed=0 total=40
+
+--- desk.cjs ---
+1 PASS 12 synthetic WAV files and their pilot cards are usable offline
+2 PASS normal reference, changed recording, invalid quality and length
+3 PASS bad or inconclusive audio excluded from all coincidences
+4 PASS motion batch run selection, evidence identifiers and no cross-run leakage
+5 PASS optional synchronization, signed offsets, 50 ms inclusive cutoff
+6 PASS untimed logs neither activate sync nor create links
+7 PASS hazard routing overrides alarm, speech and network candidates
+8 PASS unsupported findings, references, hazard wording and timestamps blocked
+9 PASS restores rebuild all analysis and cannot activate the example-only gateway
+10 PASS duplicate IDs, invalid history and post-escalation edits rejected
+11 PASS source credentials, malformed logs, size and offset bounds
+Desk and Book OK · 11 integration checks · 12 pilot cards + synthetic WAVs
+
+--- edgecases.cjs ---
+Edge cases OK · title-only safety reference, manual escalation, nested secrets, invalid digest
+
+--- hearing.cjs ---
+{"syntheticOnly":true,"n":12,"matches":12,"qualityMatches":12,"impulses":{"n":16,"maxErrorMs":10},"changes":{"n":4,"maxErrorMs":130}}
+Hearing boundary, offset, quality, resampling and classic JS checks passed.
+
+--- motion.cjs ---
+Motion OK · 8 runs · 34 invalid inputs rejected · Node + browser VM
+
+--- report.cjs ---
+1 PASS browser-free static alarm report
+2 PASS feedback report labels residual correctly
+3 PASS cross-source times include source offsets only when confirmed
+4 PASS target and review history are retained
+5 PASS manual safety escalation
+6 PASS all imported text and history is escaped
+7 PASS waveform only, no sound or base64 retained
+8 PASS low quality audio reports refusal and omits candidates
+9 PASS untimed notes-only record
+
+--- Build ---
+Rebuilt SHA-256 05fbd524aa68eed4c8ade682f612416cc04a97457cbc96ba8c3e5ccf9842ca7d
+
+PASS Independent functional checks
+PASS desk.cjs
+PASS edgecases.cjs
+PASS hearing.cjs
+PASS motion.cjs
+PASS report.cjs
+PASS Build
+PASS Standalone HTML rebuild

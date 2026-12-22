@@ -1,0 +1,16 @@
+Linux WebKitGTK 2.54.3 / file:// / in-process DOM actions / synthetic input
+SHA256 05fbd524aa68eed4c8ade682f612416cc04a97457cbc96ba8c3e5ccf9842ca7d
+Detected local resource schemes ['file']
+PASS 01 · empty startup / blank CSV / 5 examples / 12 ms cross-source link / 360 px and 1300 px
+PASS 02 · audio events / NET2 exercise / safety-only option / demo backup / switch cancel and confirm
+PASS 03 · authorization required / 72,244 chars rejected intact / three privacy blocks / malformed and empty CSV stopped
+PASS 04 · file import / exact L1-2 physical line 4 / duplicate + reversed timestamp / 5 records / markup as text
+PASS 05 · 3 tabs at 360, 390, 768, 1024, 1300 px / draft retained / missing and unrelated citations rejected / event stored
+PASS 06 · cancel export / actual JSON, static HTML, minimized summary downloads / field omission
+PASS 07 · clear queue and hidden form / restore from downloaded JSON / invalid restored citation blocked
+PASS 08 · independent supplement / risky note refused / manual handoff locks ordinary analysis
+PASS 09 · automatic safety stop / manual risk + training flags / queue isolation / three-case restore / five-demo restore / source retained
+PASS 10 · optional synthetic fixtures / batch selection / two WAV digests / 12 ms / original 2.205 s / restore + reattach + supplement
+PASS 11 · v2.3 demo restoration / brief and full exports reopened, 360 px
+PASS 12 · observed resource schemes ['file', 'blob', 'blob', 'blob', 'blob', 'blob', 'blob', 'blob', 'blob', 'blob', 'blob', 'blob', 'blob', 'blob', 'blob', 'file', 'file'] / HTTP(S) resource starts 0 / completed downloads 8
+PASS · offline UI only. No customer, controller, credentials, model or paid services used.
