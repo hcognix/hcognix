@@ -1,0 +1,68 @@
+$ python3 -B build.py
+Built HTML matches 62c62195642dc403f4bcb671f73c691c784e91a1cb223a0dbf06d5603a466917
+$ python3 -B -m unittest discover -s tests
+........................................................
+----------------------------------------------------------------------
+Ran 56 tests in 0.040s
+
+OK
+$ python3 -B test_batch_audio.py
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 1.394s
+
+OK
+$ python3 -B review_local.py examples/workbench.json examples/review-answer.json
+{
+  "mode": "offline_review",
+  "model_called": false,
+  "accepted": true,
+  "result": {
+    "route": "S04",
+    "decision": "hypothesis",
+    "refs": [
+      "M1",
+      "L1",
+      "N1"
+    ],
+    "reply": "[M1] 第 4 步发生扭矩确认报警，模拟扭矩 0.552 N·m，未发现持续位置残差。[L1] 记录保持条件未确认。[N1] 日志为自编演练，不能作为独立佐证。优先核对扭矩与转角曲线、目标值、保持窗口和独立点检记录，无法据此判断具体损坏件。"
+  },
+  "note": "通过本地格式、编号与风险规则检查。仍需人工核对证据出处、推论与适用条件。"
+}
+$ node checks/desk.cjs
+1 PASS 12 synthetic WAV files and their pilot cards are usable offline
+2 PASS normal reference, changed recording, invalid quality and length
+3 PASS bad or inconclusive audio excluded from all coincidences
+4 PASS motion batch run selection, evidence identifiers and no cross-run leakage
+5 PASS optional synchronization, signed offsets, 50 ms inclusive cutoff
+6 PASS untimed logs neither activate sync nor create links
+7 PASS hazard routing overrides alarm, speech and network candidates
+8 PASS unsupported findings, references, hazard wording and timestamps blocked
+9 PASS restores rebuild all analysis and cannot activate the example-only gateway
+10 PASS duplicate IDs, invalid history and post-escalation edits rejected
+11 PASS source credentials, malformed logs, size and offset bounds
+Desk and Book OK · 11 integration checks · 12 pilot cards + synthetic WAVs
+$ node checks/edgecases.cjs
+Edge cases OK · title-only safety reference, manual escalation, nested secrets, invalid digest
+$ node checks/hearing.cjs
+{"syntheticOnly":true,"n":12,"matches":12,"qualityMatches":12,"impulses":{"n":16,"maxErrorMs":10},"changes":{"n":4,"maxErrorMs":130}}
+Hearing boundary, offset, quality, resampling and classic JS checks passed.
+$ node checks/motion.cjs
+Motion OK · 8 runs · 34 invalid inputs rejected · Node + browser VM
+$ node checks/report.cjs
+1 PASS browser-free static alarm report
+2 PASS feedback report labels residual correctly
+3 PASS cross-source times include source offsets only when confirmed
+4 PASS target and review history are retained
+5 PASS manual safety escalation
+6 PASS all imported text and history is escaped
+7 PASS waveform only, no sound or base64 retained
+8 PASS low quality audio reports refusal and omits candidates
+9 PASS untimed notes-only record
+$ python3 -B pilot/batch_audio.py predict pilot/audio100/manifest.jsonl <temporary>/trial
+{"engine": "cpu_rules_v2", "manifest_sha256": "88ab4ac5725d53f4a5ac4d3a68f8669cef257a18b27020becca31cd9ddb3d384", "n": 12, "observations": {"clipped": 2, "gain_change": 2, "repeated_impulse": 2, "single_impulse": 2, "steady": 2, "tonal_change": 2}, "predictions_sha256": "c080c8c3a7a2ec204afb74cd6e57aa3a6097bfd93a34c4095f084393a59835eb", "quality": {"pass": 10, "reject": 2}, "schema": "hcognix.predictions/1", "wall_seconds": 0.4636}
+$ python3 -B pilot/batch_audio.py score <temporary>/trial pilot/audio100/synthetic_key.jsonl <temporary>/report
+{"caution": "仅为合成流程检查，未验证工业故障准确率。", "confusion": [{"count": 2, "expected": "clipped", "predicted": "clipped"}, {"count": 2, "expected": "gain_change", "predicted": "gain_change"}, {"count": 2, "expected": "repeated_impulse", "predicted": "repeated_impulse"}, {"count": 2, "expected": "single_impulse", "predicted": "single_impulse"}, {"count": 2, "expected": "steady", "predicted": "steady"}, {"count": 2, "expected": "tonal_change", "predicted": "tonal_change"}], "matches": 12, "n": 12, "predictions_sha256": "c080c8c3a7a2ec204afb74cd6e57aa3a6097bfd93a34c4095f084393a59835eb", "quality": [{"count": 10, "expected": "pass", "predicted": "pass"}, {"count": 2, "expected": "reject", "predicted": "reject"}], "rejected": 2, "schema": "hcognix.smoke/1", "scope": "synthetic_pipeline_only", "truth_sha256": "8f44d4515e134e461d0da3c516e32e4f3a393a6a47fa0c24d695f7b04b737ffe"}
+$ python3 -B checks/browser.py
+Browser OK · 143.0.7499.0 · 5 demos / 15 tab layouts / exports / no HTTP / imported reports / alignment / citations / safety / backup / legacy / gate preview
+PASS  |  Offline regression only  |  browser: True
