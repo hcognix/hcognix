@@ -13,6 +13,8 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 
 [试读短停复盘与交接手册](docs/short-stop-handbook.md)：从一台自动拧紧工位的四行合成记录开始，练习如何回查证据、写交接和提追问。
 
+[官网下载试读 PDF 与 2.5 RC2 工程包](https://hcognix-industrial-ai.safeheart5.chatgpt.site/short-stop-handbook)。
+
 HCognix 2.5 RC2 新增人工标注记录来源：设备报警、PLC 记录、操作员备注，或未注明／混合来源。操作员备注只允许手选引用，不自动认定为设备报警。交接页面脚本使用合成输入通过 67 项检查；不代表实际浏览器、现场产线或 SaaS 已经验证。
 
 ## 自动拧紧工位停机，机器人和 PLC 的报警先查哪条？
