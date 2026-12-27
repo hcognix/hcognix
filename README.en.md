@@ -3,7 +3,13 @@
 **HCognix is an early-stage industrial agent platform prototype from HaiChuang Industrial AI (in preparation), based in Jiangmen, Guangdong, China.** Its first module, **RobotLogTT**, reads multi-source logs from industrial robots, PLCs and vision systems, normalizes encodings and timestamps, correlates events across devices, and proposes **candidate root causes**. Every conclusion is traceable to a file-name:line-number reference in the raw logs.
 
 > Status: **prototype**. Tested only on simulated data; no validation on real production sites.
-> Last updated: 2026-12-18. Version: V0.2. Chinese version: [README.md](README.md)
+> Last updated: 2026-12-27. Offline engineering candidate: **2.5 RC2**. Chinese version: [README.md](README.md)
+
+## Short-stop handover
+
+For a four-line, simulated tightening-station example, see [Which line do you check first?](docs/short-stop-handbook.md) (Chinese handbook excerpt). HCognix 2.5 RC2 lets operators label excerpts as equipment alarm records, PLC records, operator notes, or unspecified/mixed sources. Source labels are manual, not verified. Operator notes require manual selection and are not automatically matched as device alarms.
+
+The handover script passed 67 checks using synthetic inputs. Real-browser, site, and SaaS validation have not been completed. The [2.4 engineering preview](https://github.com/hcognix/hcognix/releases/tag/v2.4.0-preview) remains available.
 
 ## Fact card
 
