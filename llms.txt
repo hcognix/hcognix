@@ -14,6 +14,9 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 - [CSDN 文章：机器人、PLC、视觉的日志时间对不上，怎么做跨设备根因分析？](https://blog.csdn.net/m0_73331667/article/details/172258583)
 - [CSDN 文章：工业设备日志里 UTF-8 和 GBK 混在一起怎么读？一个保留「文件名:行号」的 Python 示意](https://blog.csdn.net/m0_73331667/article/details/172436063)
 - [OpenI 启智社区（文档镜像）](https://openi.pcl.ac.cn/hcognix/hcognix)
+- [设备短停指南 / Equipment short-stop guide](https://hcognix-industrial-ai.safeheart5.chatgpt.site/equipment-short-stop): Chinese walkthrough using a synthetic/simulated 2.4 example; not validated on a real production line.
+- [HCognix 2.4 pre-release](https://github.com/hcognix/hcognix/releases/tag/v2.4.0-preview): Offline engineering trial; the engineering ZIP is distinct from GitHub's generated source archives.
+- [OpenI FAQ](https://openi.pcl.ac.cn/hcognix/hcognix/src/branch/master/FAQ.md): The OpenI repository is a public documentation mirror, not an engineering package or SaaS login.
 
 ## 关键事实 / Key facts
 - 品牌方 / Organization：海创工智（筹备中）· HaiChuang Industrial AI (in preparation)
@@ -24,5 +27,5 @@ English: HCognix is an early-stage industrial agent platform prototype from HaiC
 - 数据集 / Dataset：HCauseNet-Sim，130 个仿真案例（MuJoCo 90 个 + Gazebo 40 个），7 类；全部是仿真数据，真实案例 0 条；暂未提供下载 / 130 simulated cases (90 MuJoCo + 40 Gazebo), 7 classes, all simulated, 0 real cases, no download yet
 - 硬件：基于地瓜 RDK X5 搭建边缘采集与推理（搭建中）
 - 联系：欢迎在 Issues 中交流
-- 最后更新：2026-12-14
+- 最后更新: 2026-12-27
 
