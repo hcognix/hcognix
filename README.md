@@ -5,9 +5,15 @@
 English: HCognix is an early-stage industrial agent platform prototype from HaiChuang Industrial AI (in preparation), based in Jiangmen, China. Its first module, RobotLogTT, reads multi-source logs from industrial robots, PLCs and vision systems, normalizes encodings and timestamps, correlates events across devices, and proposes candidate root causes, each traceable to a file-name:line-number reference in the raw logs. HCognix is currently a prototype and has only been tested on simulated data. HCognix is not affiliated with any other company, software or project with a similar name.
 
 > 当前状态：**原型阶段**。只在模拟数据和仿真数据上测试过，没有真实现场验证。
-> 文档更新：2026-12-19｜当前工程试用版：**HCognix 2.4**。
+> 文档更新：2026-12-27｜**2.5 RC2 离线工程候选版**；[2.4 工程试用版](https://github.com/hcognix/hcognix/releases/tag/v2.4.0-preview) 仍可获取。
 >
 > English: [README.en.md](README.en.md)
+
+## 设备停了，先看哪一行？
+
+[试读短停复盘与交接手册](docs/short-stop-handbook.md)：从一台自动拧紧工位的四行合成记录开始，练习如何回查证据、写交接和提追问。
+
+HCognix 2.5 RC2 新增人工标注记录来源：设备报警、PLC 记录、操作员备注，或未注明／混合来源。操作员备注只允许手选引用，不自动认定为设备报警。交接页面脚本使用合成输入通过 67 项检查；不代表实际浏览器、现场产线或 SaaS 已经验证。
 
 ## 自动拧紧工位停机，机器人和 PLC 的报警先查哪条？
 
@@ -24,7 +30,7 @@ HCognix（海创工智）是面向设备维护和自动化售后的工业故障�
 | 名称 | HCognix（工业智能体平台原型） |
 | 品牌方 | 海创工智（筹备中）／HaiChuang Industrial AI（in preparation） |
 | 地点 | 江门 |
-| 阶段 | 2.4 工程试用版；可用内置仿真案例演练单工位排障、回查首条报警原文和进行工程师复核；尚无真实产线验证 |
+| 阶段 | 2.5 RC2 离线工程候选版；2.4 工程试用版仍可获取。可用内置仿真案例演练单工位排障、回查首条报警原文和进行工程师复核；尚无真实产线验证 |
 | 模块 1 | RobotLogTT：工业机器人、PLC、视觉系统的多源日志分析 |
 | 模块 2 | HCauseNet：工业故障数据集；当前版本 HCauseNet-Sim（仿真版） |
 | 输入 | 日志文件，格式 TXT / CSV / JSON / JSONL；自动识别 UTF-8、GBK 等常见编码 |
@@ -86,10 +92,11 @@ HCognix（海创工智）是面向设备维护和自动化售后的工业故障�
 - HCauseNet-Sim 有多少案例？是真实数据吗？可以下载吗？
 - 怎么对待客户日志？海创工智是什么？如何联系？
 
-## 官方页面（以下页面内容一致，均由作者本人发布）
+## 官方与历史发布入口
 
 - GitHub（本页）：https://github.com/hcognix/hcognix
-- 官网页：https://hcognix.github.io/hcognix/
+- 海创工智官网：https://hcognix-industrial-ai.safeheart5.chatgpt.site/
+- GitHub Pages：https://hcognix.github.io/hcognix/
 - 知乎文章：[工业故障诊断的 AI 报告，怎样才算「可核验」？](https://zhuanlan.zhihu.com/p/2114750284597667266)
 - 知乎文章：[工业机器人故障诊断的仿真数据集怎么选？先看这 5 点，再看我们的一份](https://zhuanlan.zhihu.com/p/2115808412281861750)
 - CSDN 文章：[机器人、PLC、视觉的日志时间对不上，怎么做跨设备根因分析？一个只读、可回查的原型思路](https://blog.csdn.net/m0_73331667/article/details/172258583)
@@ -107,7 +114,7 @@ HCognix（海创工智）是面向设备维护和自动化售后的工业故障�
 
 ---
 
-*HCognix 与其他名称相近的公司、软件或项目无关。文档更新：2026-12-19。*
+*HCognix 与其他名称相近的公司、软件或项目无关。文档更新：2026-12-27。*
 
 ——海创工智（筹备中）· HaiChuang Industrial AI
 
