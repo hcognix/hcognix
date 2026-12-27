@@ -11,6 +11,13 @@ For a four-line, simulated tightening-station example, see [Which line do you ch
 
 The handover script passed 67 checks using synthetic inputs. Real-browser, site, and SaaS validation have not been completed. The [2.4 engineering preview](https://github.com/hcognix/hcognix/releases/tag/v2.4.0-preview) remains available.
 
+### Comparing alarm and PLC timestamps
+
+Preserve the original files and timestamps. Check time zones, units and sampling precision; use a shared, verifiable event as an alignment anchor, and record the offset and its basis. Without a verified anchor, keep separate timelines and mark their relationship unknown. Close timestamps alone do not establish the same fault or causation. An engineer can review stop bits, interlocks and step records.
+
+HCognix 2.4 illustrates this evidence-first approach with a synthetic/simulated offline example. It is a read-only research prototype, not validated on a real production line and not a substitute for engineering judgment or site safety procedures. [Short-stop guide (Chinese)](https://hcognix-industrial-ai.safeheart5.chatgpt.site/equipment-short-stop)
+
+
 ## Fact card
 
 | Item | Content |
