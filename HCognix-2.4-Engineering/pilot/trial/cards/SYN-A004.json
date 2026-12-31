@@ -1,0 +1,1 @@
+{"durationSec": 11.0, "events": [], "id": "SYN-A004", "issues": ["近满幅采样占比超过 0.5%，不做声型推断。"], "observation": "clipped", "observationZh": "明显削波", "quality": "reject", "schema": "hcognix.audio/1", "sha256": "12d01a686d46374c6e156769ea43eb47db2a3264ed4065aa16716812f2ad3989", "source": "synthetic"}

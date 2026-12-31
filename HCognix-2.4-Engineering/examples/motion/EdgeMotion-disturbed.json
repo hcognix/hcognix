@@ -1,0 +1,101 @@
+{
+  "schema": "edgemotion.review/3.1",
+  "model": "cascade2-v1",
+  "version": "3.1.0",
+  "format": "pulses",
+  "source": "simulation",
+  "asset": "SIM-XY",
+  "dt": 0.005,
+  "n": 644,
+  "run": "disturbed",
+  "calRun": "fit",
+  "calFrames": 1138,
+  "startTick": "1000",
+  "hardwareValidated": false,
+  "axes": [
+    {
+      "name": "X",
+      "id": "1",
+      "threshold": 0.08,
+      "hold": 3,
+      "baseline": 0.4205654227115065,
+      "rmse": 0.07494076559159427,
+      "rmseInRange": 0.07494076559159427,
+      "peak": 0.26427077025298473,
+      "peakIndex": 154,
+      "atSec": 0.77,
+      "improvement": 82.18094937324388,
+      "beyond": 0,
+      "excessSpeed": 0,
+      "nonzeroStatus": 0,
+      "statusCount": 0,
+      "coverage": 1,
+      "intervals": [
+        {
+          "first": 107,
+          "last": 163,
+          "peakAt": 154,
+          "peak": 0.26427077025298473
+        }
+      ],
+      "ranges": [],
+      "statusEvents": [],
+      "model": {
+        "delay": 2,
+        "ratio": 1.4629588859973794,
+        "tauSec": 0.007314794429986897,
+        "fitRmse": 0.001372977639432872,
+        "boundary": false,
+        "lo": -12,
+        "hi": 36,
+        "vmax": 32.00000000000003
+      }
+    },
+    {
+      "name": "Y",
+      "id": "2",
+      "threshold": 0.08,
+      "hold": 3,
+      "baseline": 0.29487681386021636,
+      "rmse": 0.001143343455202602,
+      "rmseInRange": 0.001143343455202602,
+      "peak": 0.003765571443151927,
+      "peakIndex": 373,
+      "atSec": 1.865,
+      "improvement": 99.61226403655304,
+      "beyond": 0,
+      "excessSpeed": 0,
+      "nonzeroStatus": 0,
+      "statusCount": 0,
+      "coverage": 1,
+      "intervals": [],
+      "ranges": [],
+      "statusEvents": [],
+      "model": {
+        "delay": 3,
+        "ratio": 0.9850673295185481,
+        "tauSec": 0.0049253366475927405,
+        "fitRmse": 0.0010762958868550392,
+        "boundary": false,
+        "lo": -16,
+        "hi": 20,
+        "vmax": 24.0000000000002
+      }
+    }
+  ],
+  "summary": {
+    "problems": 1,
+    "outsideFrames": 0,
+    "flags": 0,
+    "station": [],
+    "weak": []
+  },
+  "units": {
+    "position": "mm",
+    "time": "s",
+    "speed": "mm/s",
+    "torque": "N·m",
+    "frameIndex": "0-based inclusive"
+  },
+  "limits": "只读模型复核。阈值为复核规则。候选原因与安全结论需独立验证。"
+}

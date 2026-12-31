@@ -1,0 +1,192 @@
+{
+  "schema": "edgemotion.batch/3.1",
+  "source": "simulation",
+  "hardware_validated": false,
+  "asset": "SIM-XY",
+  "input_kind": "pulse",
+  "period_ms": 5.0,
+  "axes": {
+    "1": {
+      "name": "X",
+      "review_mm": 0.08
+    },
+    "2": {
+      "name": "Y",
+      "review_mm": 0.08
+    }
+  },
+  "calibration": {
+    "run": "fit",
+    "input_sha256": "fb48599b9b7bee02f5579344cd8e3836e0ea530905dbd6e3d35d62e2aa9ff432",
+    "motion_sha256": "09cbd4f494fa59994332eb1da11d3568975561b861fba0397ae554590843b236",
+    "frames": 1138,
+    "nonzero_status_samples": {
+      "1": 0,
+      "2": 0
+    }
+  },
+  "model_sha256": "4c23235b04dea731f283eb5464037a750e5ccc9f0a7810014ed5a28d6c3d061e",
+  "runs": [
+    {
+      "version": "3.0.0",
+      "run": "holdout",
+      "frames": 644,
+      "source": "simulation",
+      "asset": "SIM-XY",
+      "model_sha256": "4c23235b04dea731f283eb5464037a750e5ccc9f0a7810014ed5a28d6c3d061e",
+      "signals_sha256": "3264e64654348f36624606b1d5e1d9236512bbb1c5599d87e10cfcde3681aaca",
+      "hardware_validated": false,
+      "axes": {
+        "1": {
+          "model_rmse_mm": 0.0013963560172940593,
+          "baseline_rmse_mm": 0.37723854126634876,
+          "max_abs_residual_mm": 0.004660616944187623,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 0,
+          "review_intervals": [],
+          "calibration_peak_mm_s": 32.00000000000003,
+          "peak_mm_s": 32.00000000000003,
+          "excess_speed_samples": 0,
+          "axis": "X",
+          "axis_id": "1",
+          "peak_s": 0.395,
+          "peak_step": null,
+          "peak_index": 79,
+          "peak_residual_mm": 0.004660616944187623,
+          "review_mm": 0.08,
+          "review_segments": 0,
+          "nonzero_status_samples": 0,
+          "measured_command_range_mm": [
+            0.0,
+            24.0
+          ]
+        },
+        "2": {
+          "model_rmse_mm": 0.0011433434552026024,
+          "baseline_rmse_mm": 0.2948768138602164,
+          "max_abs_residual_mm": 0.003765571443151927,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 0,
+          "review_intervals": [],
+          "calibration_peak_mm_s": 24.0000000000002,
+          "peak_mm_s": 24.00000000000011,
+          "excess_speed_samples": 0,
+          "axis": "Y",
+          "axis_id": "2",
+          "peak_s": 1.865,
+          "peak_step": null,
+          "peak_index": 373,
+          "peak_residual_mm": 0.003765571443151927,
+          "review_mm": 0.08,
+          "review_segments": 0,
+          "nonzero_status_samples": 0,
+          "measured_command_range_mm": [
+            -11.0,
+            12.0
+          ]
+        }
+      },
+      "station_fault_frames": 0,
+      "duration_s": 3.215,
+      "steps": [],
+      "events": [],
+      "input_sha256": "3a0d14e28a08851255575491d54cf34da2cc3ddc0bc7f8bb786fb319f9caa2d2",
+      "motion_sha256": "a46f8b90efa6d3cd7fada1b0097bf86f29c59a164227e97a3f463b18f735d741"
+    },
+    {
+      "version": "3.0.0",
+      "run": "disturbed",
+      "frames": 644,
+      "source": "simulation",
+      "asset": "SIM-XY",
+      "model_sha256": "4c23235b04dea731f283eb5464037a750e5ccc9f0a7810014ed5a28d6c3d061e",
+      "signals_sha256": "1baa86176b401b60df4249b8907f4634cd930c0aca5a9a7774bcf979936606b9",
+      "hardware_validated": false,
+      "axes": {
+        "1": {
+          "model_rmse_mm": 0.07494076559159427,
+          "baseline_rmse_mm": 0.4205654227115065,
+          "max_abs_residual_mm": 0.26427077025298473,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 0,
+          "review_intervals": [
+            {
+              "first": 107,
+              "last": 163,
+              "start_s": 0.535,
+              "end_s": 0.8150000000000001,
+              "peak_mm": 0.26427077025298473
+            }
+          ],
+          "calibration_peak_mm_s": 32.00000000000003,
+          "peak_mm_s": 32.00000000000003,
+          "excess_speed_samples": 0,
+          "axis": "X",
+          "axis_id": "1",
+          "peak_s": 0.77,
+          "peak_step": null,
+          "peak_index": 154,
+          "peak_residual_mm": -0.26427077025298473,
+          "review_mm": 0.08,
+          "review_segments": 1,
+          "nonzero_status_samples": 0,
+          "measured_command_range_mm": [
+            0.0,
+            24.0
+          ]
+        },
+        "2": {
+          "model_rmse_mm": 0.0011433434552026024,
+          "baseline_rmse_mm": 0.2948768138602164,
+          "max_abs_residual_mm": 0.003765571443151927,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 0,
+          "review_intervals": [],
+          "calibration_peak_mm_s": 24.0000000000002,
+          "peak_mm_s": 24.00000000000011,
+          "excess_speed_samples": 0,
+          "axis": "Y",
+          "axis_id": "2",
+          "peak_s": 1.865,
+          "peak_step": null,
+          "peak_index": 373,
+          "peak_residual_mm": 0.003765571443151927,
+          "review_mm": 0.08,
+          "review_segments": 0,
+          "nonzero_status_samples": 0,
+          "measured_command_range_mm": [
+            -11.0,
+            12.0
+          ]
+        }
+      },
+      "station_fault_frames": 0,
+      "duration_s": 3.215,
+      "steps": [],
+      "events": [
+        {
+          "run": "disturbed",
+          "kind": "residual",
+          "axis_id": "1",
+          "axis": "X",
+          "first": 107,
+          "last": 163,
+          "start_s": 0.535,
+          "end_s": 0.8150000000000001,
+          "frame_count": 57,
+          "start_step": null,
+          "end_step": null,
+          "peak_s": 0.77,
+          "peak_mm": 0.26427077025298473,
+          "peak_step": null
+        }
+      ],
+      "input_sha256": "c8321b976453cd2f55c5eacc55f562d4f54ee112dca343b54d9ecd3d95925691",
+      "motion_sha256": "696a6f4cf15c725101609ca3d4b00f128dda1a2609bc5858fbbd075c2f9743d2"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"durationSec": 11.0, "events": [{"end": 11.0, "kind": "整体音量变化", "start": 5.78}], "id": "SYN-A007", "issues": [], "observation": "gain_change", "observationZh": "整体音量变化", "quality": "pass", "schema": "hcognix.audio/1", "sha256": "48d598157d394b906effcbaa713d373179b1369e61a390409c2337fffe57b2d4", "source": "synthetic"}

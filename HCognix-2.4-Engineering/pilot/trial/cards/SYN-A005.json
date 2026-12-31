@@ -1,0 +1,1 @@
+{"durationSec": 11.0, "events": [{"end": 6.18, "kind": "单次冲击", "start": 6.14}], "id": "SYN-A005", "issues": [], "observation": "single_impulse", "observationZh": "单次冲击", "quality": "pass", "schema": "hcognix.audio/1", "sha256": "f2011135f9bc610678ff34fb37ad34a9fb44ecd78a7bd41cb9e66e8a7a78e8ec", "source": "synthetic"}

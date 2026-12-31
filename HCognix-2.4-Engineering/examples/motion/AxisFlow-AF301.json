@@ -1,0 +1,48 @@
+{
+  "schema": "axisflow.run/1",
+  "source": "simulation",
+  "station": "screw",
+  "scenario": "slip",
+  "dtMs": 1,
+  "status": "fault",
+  "faultCode": 301,
+  "reason": "拧紧扭矩未达到或保持不足",
+  "endMs": 1962,
+  "plannedMs": 12570,
+  "peakMmSec": 185.61833186875603,
+  "maxErrorMm": [
+    0.5136187445605955,
+    0.3194492469943384,
+    0.1891009744900991
+  ],
+  "finished": 0,
+  "planned": 4,
+  "step": 4,
+  "events": [
+    {
+      "t": 1,
+      "step": 1,
+      "msg": "来料确认"
+    },
+    {
+      "t": 301,
+      "step": 2,
+      "msg": "直线移位"
+    },
+    {
+      "t": 821,
+      "step": 3,
+      "msg": "直线移位"
+    },
+    {
+      "t": 1483,
+      "step": 4,
+      "msg": "定扭拧紧"
+    },
+    {
+      "t": 1962,
+      "msg": "AF301 · 拧紧扭矩未达到或保持不足",
+      "code": 301
+    }
+  ]
+}

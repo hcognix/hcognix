@@ -1,0 +1,539 @@
+{
+  "schema": "edgemotion.batch/3.1",
+  "source": "simulation",
+  "hardware_validated": false,
+  "asset": "AxisFlow-XYZ-SIM",
+  "input_kind": "axisflow",
+  "period_ms": 1.0,
+  "axes": {
+    "1": {
+      "name": "X",
+      "review_mm": 0.08
+    },
+    "2": {
+      "name": "Y",
+      "review_mm": 0.08
+    },
+    "3": {
+      "name": "Z",
+      "review_mm": 0.08
+    }
+  },
+  "calibration": {
+    "run": "AF_CAL",
+    "input_sha256": "e4b4b9f99a3c89991be774deabf4c4c1b508717a7ae8bba921e40e88711d8368",
+    "motion_sha256": "1ff9328bc24792bcb4423f7241c8770367aa3016e36dbaab3642ed0709379d77",
+    "frames": 12571,
+    "nonzero_status_samples": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  },
+  "model_sha256": "323c4257ff71a7357f4630a9a8ebd43981ab9e4664392cbaac52959c8e5846d8",
+  "runs": [
+    {
+      "version": "3.0.0",
+      "run": "AF_001",
+      "frames": 1963,
+      "source": "simulation",
+      "asset": "AxisFlow-XYZ-SIM",
+      "model_sha256": "323c4257ff71a7357f4630a9a8ebd43981ab9e4664392cbaac52959c8e5846d8",
+      "signals_sha256": "d2493b4cb407afbe9e8018af32315a48eb4777c88472ab8c5a51821fcdcbb25b",
+      "hardware_validated": false,
+      "axes": {
+        "1": {
+          "model_rmse_mm": 0.0009114602338323027,
+          "baseline_rmse_mm": 0.16853060342072312,
+          "max_abs_residual_mm": 0.0027454463658926898,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 1,
+          "review_intervals": [],
+          "calibration_peak_mm_s": 230.0000000000182,
+          "peak_mm_s": 162.3000000000019,
+          "excess_speed_samples": 0,
+          "axis": "X",
+          "axis_id": "1",
+          "peak_s": 0.7030000000000001,
+          "peak_step": 2,
+          "peak_index": 703,
+          "peak_residual_mm": -0.0027454463658926898,
+          "review_mm": 0.08,
+          "review_segments": 0,
+          "nonzero_status_samples": 1,
+          "measured_command_range_mm": [
+            20.0,
+            65.0
+          ]
+        },
+        "2": {
+          "model_rmse_mm": 0.0006185632152499625,
+          "baseline_rmse_mm": 0.10482076145784848,
+          "max_abs_residual_mm": 0.0017685966505247563,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 1,
+          "review_intervals": [],
+          "calibration_peak_mm_s": 229.99999999998977,
+          "peak_mm_s": 90.20000000000294,
+          "excess_speed_samples": 0,
+          "axis": "Y",
+          "axis_id": "2",
+          "peak_s": 0.429,
+          "peak_step": 2,
+          "peak_index": 429,
+          "peak_residual_mm": 0.0017685966505247563,
+          "review_mm": 0.08,
+          "review_segments": 0,
+          "nonzero_status_samples": 1,
+          "measured_command_range_mm": [
+            20.0,
+            45.0
+          ]
+        },
+        "3": {
+          "model_rmse_mm": 0.0002205495242389433,
+          "baseline_rmse_mm": 0.07000603791003626,
+          "max_abs_residual_mm": 0.0006653768444717656,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 1,
+          "review_intervals": [],
+          "calibration_peak_mm_s": 100.00000000000142,
+          "peak_mm_s": 85.00000000000085,
+          "excess_speed_samples": 0,
+          "axis": "Z",
+          "axis_id": "3",
+          "peak_s": 1.312,
+          "peak_step": 3,
+          "peak_index": 1312,
+          "peak_residual_mm": 0.0006653768444717656,
+          "review_mm": 0.08,
+          "review_segments": 0,
+          "nonzero_status_samples": 1,
+          "measured_command_range_mm": [
+            5.0,
+            35.0
+          ]
+        }
+      },
+      "station_fault_frames": 1,
+      "duration_s": 1.962,
+      "steps": [
+        {
+          "step": 1,
+          "first": 0,
+          "last": 300,
+          "start_s": 0.0,
+          "end_s": 0.3
+        },
+        {
+          "step": 2,
+          "first": 301,
+          "last": 820,
+          "start_s": 0.301,
+          "end_s": 0.8200000000000001
+        },
+        {
+          "step": 3,
+          "first": 821,
+          "last": 1482,
+          "start_s": 0.8210000000000001,
+          "end_s": 1.482
+        },
+        {
+          "step": 4,
+          "first": 1483,
+          "last": 1962,
+          "start_s": 1.483,
+          "end_s": 1.962
+        }
+      ],
+      "events": [
+        {
+          "run": "AF_001",
+          "kind": "station_fault",
+          "axis_id": "",
+          "axis": "",
+          "first": 1962,
+          "last": 1962,
+          "start_s": 1.962,
+          "end_s": 1.962,
+          "frame_count": 1,
+          "start_step": 4,
+          "end_step": 4,
+          "fault_code": 301
+        }
+      ],
+      "input_sha256": "0ce597d53e86a575f22b9887d7fe3aef9dc06d417730838f28beb854468c26c6",
+      "motion_sha256": "d79a09c11fbef6f48baabd888b029e9a039ed1b8489ed993b99b8a91db205740"
+    },
+    {
+      "version": "3.0.0",
+      "run": "AF_002",
+      "frames": 13231,
+      "source": "simulation",
+      "asset": "AxisFlow-XYZ-SIM",
+      "model_sha256": "323c4257ff71a7357f4630a9a8ebd43981ab9e4664392cbaac52959c8e5846d8",
+      "signals_sha256": "55624eb3703a1e1c1534f6cdcc7a18fff92f9a437d32827d0d71480245f3cf7b",
+      "hardware_validated": false,
+      "axes": {
+        "1": {
+          "model_rmse_mm": 0.0006673027671183675,
+          "baseline_rmse_mm": 0.19145051805394653,
+          "max_abs_residual_mm": 0.003148224699703661,
+          "better_than_command": true,
+          "beyond_calibration": 1016,
+          "flagged_samples": 0,
+          "review_intervals": [],
+          "calibration_peak_mm_s": 230.0000000000182,
+          "peak_mm_s": 214.50000000000102,
+          "excess_speed_samples": 0,
+          "axis": "X",
+          "axis_id": "1",
+          "peak_s": 12.988,
+          "peak_step": 11,
+          "peak_index": 12988,
+          "peak_residual_mm": 0.003148224699703661,
+          "review_mm": 0.08,
+          "review_segments": 0,
+          "nonzero_status_samples": 0,
+          "measured_command_range_mm": [
+            20.0,
+            255.0
+          ]
+        },
+        "2": {
+          "model_rmse_mm": 0.0004136097222995626,
+          "baseline_rmse_mm": 0.13093601692546153,
+          "max_abs_residual_mm": 0.0017719374440474667,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 0,
+          "review_intervals": [],
+          "calibration_peak_mm_s": 229.99999999998977,
+          "peak_mm_s": 107.30000000000217,
+          "excess_speed_samples": 0,
+          "axis": "Y",
+          "axis_id": "2",
+          "peak_s": 0.444,
+          "peak_step": 2,
+          "peak_index": 444,
+          "peak_residual_mm": 0.0017719374440474667,
+          "review_mm": 0.08,
+          "review_segments": 0,
+          "nonzero_status_samples": 0,
+          "measured_command_range_mm": [
+            20.0,
+            145.0
+          ]
+        },
+        "3": {
+          "model_rmse_mm": 0.00014982304006385498,
+          "baseline_rmse_mm": 0.04134903881724786,
+          "max_abs_residual_mm": 0.0008506978767996998,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 0,
+          "review_intervals": [],
+          "calibration_peak_mm_s": 100.00000000000142,
+          "peak_mm_s": 100.00000000000142,
+          "excess_speed_samples": 0,
+          "axis": "Z",
+          "axis_id": "3",
+          "peak_s": 12.394,
+          "peak_step": 10,
+          "peak_index": 12394,
+          "peak_residual_mm": -0.0008506978767996998,
+          "review_mm": 0.08,
+          "review_segments": 0,
+          "nonzero_status_samples": 0,
+          "measured_command_range_mm": [
+            5.0,
+            35.0
+          ]
+        }
+      },
+      "station_fault_frames": 0,
+      "duration_s": 13.23,
+      "steps": [
+        {
+          "step": 1,
+          "first": 0,
+          "last": 300,
+          "start_s": 0.0,
+          "end_s": 0.3
+        },
+        {
+          "step": 2,
+          "first": 301,
+          "last": 912,
+          "start_s": 0.301,
+          "end_s": 0.912
+        },
+        {
+          "step": 3,
+          "first": 913,
+          "last": 1475,
+          "start_s": 0.913,
+          "end_s": 1.475
+        },
+        {
+          "step": 4,
+          "first": 1476,
+          "last": 1555,
+          "start_s": 1.476,
+          "end_s": 1.555
+        },
+        {
+          "step": 5,
+          "first": 1556,
+          "last": 3924,
+          "start_s": 1.556,
+          "end_s": 3.924
+        },
+        {
+          "step": 6,
+          "first": 3925,
+          "last": 6715,
+          "start_s": 3.9250000000000003,
+          "end_s": 6.715
+        },
+        {
+          "step": 7,
+          "first": 6716,
+          "last": 9084,
+          "start_s": 6.716,
+          "end_s": 9.084
+        },
+        {
+          "step": 8,
+          "first": 9085,
+          "last": 11875,
+          "start_s": 9.085,
+          "end_s": 11.875
+        },
+        {
+          "step": 9,
+          "first": 11876,
+          "last": 11955,
+          "start_s": 11.876,
+          "end_s": 11.955
+        },
+        {
+          "step": 10,
+          "first": 11956,
+          "last": 12518,
+          "start_s": 11.956,
+          "end_s": 12.518
+        },
+        {
+          "step": 11,
+          "first": 12519,
+          "last": 13130,
+          "start_s": 12.519,
+          "end_s": 13.13
+        },
+        {
+          "step": 12,
+          "first": 13131,
+          "last": 13230,
+          "start_s": 13.131,
+          "end_s": 13.23
+        }
+      ],
+      "events": [
+        {
+          "run": "AF_002",
+          "kind": "range",
+          "axis_id": "1",
+          "axis": "X",
+          "first": 4812,
+          "last": 5827,
+          "start_s": 4.812,
+          "end_s": 5.827,
+          "frame_count": 1016,
+          "start_step": 6,
+          "end_step": 6,
+          "peak_s": 5.319,
+          "peak_mm": 20.0,
+          "peak_step": 6
+        }
+      ],
+      "input_sha256": "dca5e537ac2fc9dba47a81395f811fcd1142a4ab3f90bc984a44679e93362e49",
+      "motion_sha256": "eb28e5a138ff5b99adde50fd75ce6aaecbf54f5edba4aeaacaee8dfbe3ab1012"
+    },
+    {
+      "version": "3.0.0",
+      "run": "AF_003",
+      "frames": 392,
+      "source": "simulation",
+      "asset": "AxisFlow-XYZ-SIM",
+      "model_sha256": "323c4257ff71a7357f4630a9a8ebd43981ab9e4664392cbaac52959c8e5846d8",
+      "signals_sha256": "8576f7e4f3c632c8b96e90d50058e11d721907a22ed8b7e1ab0ef22e10eb980d",
+      "hardware_validated": false,
+      "axes": {
+        "1": {
+          "model_rmse_mm": 0.31376013801274166,
+          "baseline_rmse_mm": 0.35057168711423664,
+          "max_abs_residual_mm": 1.659150600883791,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 1,
+          "review_intervals": [
+            {
+              "first": 334,
+              "last": 391,
+              "start_s": 0.334,
+              "end_s": 0.391,
+              "peak_mm": 1.659150600883791
+            }
+          ],
+          "calibration_peak_mm_s": 230.0000000000182,
+          "peak_mm_s": 53.69999999999919,
+          "excess_speed_samples": 0,
+          "axis": "X",
+          "axis_id": "1",
+          "peak_s": 0.391,
+          "peak_step": 2,
+          "peak_index": 391,
+          "peak_residual_mm": -1.659150600883791,
+          "review_mm": 0.08,
+          "review_segments": 1,
+          "nonzero_status_samples": 1,
+          "measured_command_range_mm": [
+            20.0,
+            21.823
+          ]
+        },
+        "2": {
+          "model_rmse_mm": 0.17198842675052642,
+          "baseline_rmse_mm": 0.19476701230350285,
+          "max_abs_residual_mm": 0.9113338138703035,
+          "better_than_command": true,
+          "beyond_calibration": 0,
+          "flagged_samples": 1,
+          "review_intervals": [
+            {
+              "first": 341,
+              "last": 391,
+              "start_s": 0.341,
+              "end_s": 0.391,
+              "peak_mm": 0.9113338138703035
+            }
+          ],
+          "calibration_peak_mm_s": 229.99999999998977,
+          "peak_mm_s": 29.79999999999805,
+          "excess_speed_samples": 0,
+          "axis": "Y",
+          "axis_id": "2",
+          "peak_s": 0.391,
+          "peak_step": 2,
+          "peak_index": 391,
+          "peak_residual_mm": -0.9113338138703035,
+          "review_mm": 0.08,
+          "review_segments": 1,
+          "nonzero_status_samples": 1,
+          "measured_command_range_mm": [
+            20.0,
+            21.0128
+          ]
+        },
+        "3": {
+          "model_rmse_mm": 0.0,
+          "baseline_rmse_mm": 0.0,
+          "max_abs_residual_mm": 0.0,
+          "better_than_command": false,
+          "beyond_calibration": 0,
+          "flagged_samples": 1,
+          "review_intervals": [],
+          "calibration_peak_mm_s": 100.00000000000142,
+          "peak_mm_s": 0.0,
+          "excess_speed_samples": 0,
+          "axis": "Z",
+          "axis_id": "3",
+          "peak_s": 0.0,
+          "peak_step": 1,
+          "peak_index": 0,
+          "peak_residual_mm": 0.0,
+          "review_mm": 0.08,
+          "review_segments": 0,
+          "nonzero_status_samples": 1,
+          "measured_command_range_mm": [
+            35.0,
+            35.0
+          ]
+        }
+      },
+      "station_fault_frames": 1,
+      "duration_s": 0.391,
+      "steps": [
+        {
+          "step": 1,
+          "first": 0,
+          "last": 300,
+          "start_s": 0.0,
+          "end_s": 0.3
+        },
+        {
+          "step": 2,
+          "first": 301,
+          "last": 391,
+          "start_s": 0.301,
+          "end_s": 0.391
+        }
+      ],
+      "events": [
+        {
+          "run": "AF_003",
+          "kind": "residual",
+          "axis_id": "1",
+          "axis": "X",
+          "first": 334,
+          "last": 391,
+          "start_s": 0.334,
+          "end_s": 0.391,
+          "frame_count": 58,
+          "start_step": 2,
+          "end_step": 2,
+          "peak_s": 0.391,
+          "peak_mm": 1.659150600883791,
+          "peak_step": 2
+        },
+        {
+          "run": "AF_003",
+          "kind": "residual",
+          "axis_id": "2",
+          "axis": "Y",
+          "first": 341,
+          "last": 391,
+          "start_s": 0.341,
+          "end_s": 0.391,
+          "frame_count": 51,
+          "start_step": 2,
+          "end_step": 2,
+          "peak_s": 0.391,
+          "peak_mm": 0.9113338138703035,
+          "peak_step": 2
+        },
+        {
+          "run": "AF_003",
+          "kind": "station_fault",
+          "axis_id": "",
+          "axis": "",
+          "first": 391,
+          "last": 391,
+          "start_s": 0.391,
+          "end_s": 0.391,
+          "frame_count": 1,
+          "start_step": 2,
+          "end_step": 2,
+          "fault_code": 201
+        }
+      ],
+      "input_sha256": "32b334f47e3d90115ccc161595edacdaab2dd790582e1aa644cc77c3aa8ebb4a",
+      "motion_sha256": "a954d62fa988f1f85ae7056d77942a43e6496cad8126dbe4f6ec93bbf972d95c"
+    }
+  ]
+}

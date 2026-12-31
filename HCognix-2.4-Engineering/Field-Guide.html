@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-d6iI7zxNXhMr9yskwutqMxrnH8uNBZXEWEn9/+2CxHQ='; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HCognix · 单工位试用与验收</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#152e40;--ink:#152e40;--teal:#00665f;--rule:#c6d5db;--sub:#4b6271;background:#eaf0f3;font:16px/1.58 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+body{margin:0}main,nav{width:min(100%,860px);margin:auto}
+nav{padding:18px 4px;display:flex;align-items:center;gap:22px;font-size:14px}
+nav a{color:var(--teal);text-underline-offset:4px}
+button{background:var(--teal);color:white;cursor:pointer;border:none;font:inherit;padding:.7em 1.1em;border-radius:5px;margin-left:auto}
+article{padding:5% 7%;margin-bottom:24px;background:white;box-shadow:0 4px 16px #0d26310c}
+header{display:flex;align-items:center;justify-content:space-between;gap:.5em;border-bottom:2px solid var(--teal);padding-bottom:10px;color:var(--teal);font-weight:650;letter-spacing:.04em;font-size:.9em}
+code{overflow-wrap:anywhere;font-size:.97em}header b{font-size:1.35em;letter-spacing:.015em}
+h1{margin:.65em 0 .25em;line-height:1.32;letter-spacing:.01em;font-size:1.94em}
+h2{font-size:1.1em;margin:0 0 .22em}p{margin:0}
+.intro{color:var(--sub);margin-bottom:1.1em}
+aside{padding:.8em 1em;border-left:.23em solid var(--teal);background:#edf6f5}
+aside strong{color:var(--teal)}aside.warn{border-color:#a94016;background:#fff4ec}aside.warn strong{color:#92340d}
+ol{list-style:none;padding:0;margin:1.15em 0;counter-reset:steps}
+li{position:relative;counter-increment:steps;padding-left:3.2em}
+li+li{margin-top:.93em;border-top:1px solid var(--rule);padding-top:.93em}
+li:before{content:counter(steps,decimal-leading-zero);color:var(--teal);font:bold 1.32em/1.37 ui-monospace,monospace;position:absolute;left:.05em}
+footer{margin-top:1em;color:var(--sub);font-size:.91em}
+#form section{margin:1em 0 .65em;padding-top:.72em;border-top:1px solid var(--rule)}
+#form h2{color:var(--teal);margin-bottom:.5em}
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55em 1em}
+.full{grid-column:1/-1}
+label{font-size:.97em}
+textarea{display:block;width:100%;min-height:2.28em;resize:vertical;padding:.3em .52em;color:inherit;font:inherit;line-height:1.45;border:1px solid #9ab1bb;background:#fbfdfe;border-radius:4px;field-sizing:content}
+textarea:focus,button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #138783;outline-offset:2px}
+input{height:1.1em;width:1.1em;margin:0 .36em .14em 0;vertical-align:middle;accent-color:var(--teal)}
+.pick{display:flex;gap:.35em 1.1em;align-items:baseline;flex-wrap:wrap;margin:.55em 0}
+.pick b{font-size:.95em;min-width:5.4em}.pick label{white-space:nowrap}
+small{color:var(--sub)}#eligibility{font-size:.9em;margin-top:.76em}
+.printValue{display:none}
+@media screen and (max-width:640px){
+ article{padding:6% 5%}nav{padding:10px 4%;gap:1em;font-size:13px}
+ h1{font-size:clamp(1.22em,6.2vw,1.62em)}li{padding-left:2.3em}
+ .fields{grid-template-columns:1fr}.pick b{width:100%}.pick{gap:.35em .9em}
+ header{font-size:.8em}header b{font-size:1.23em}
+}
+@page{size:A4;margin:13mm 15mm}
+@media print{
+ :root{font-size:10.2pt;line-height:1.46;background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ article{padding:0;margin:0;box-shadow:none}
+ h1{margin:.45em 0 .24em;font-size:1.73em}header{padding-bottom:.42em}
+ .intro{margin-bottom:.85em}aside{padding:.68em .9em}
+ ol{margin:.88em 0}li+li{padding-top:.68em;margin-top:.68em}footer{margin-top:.78em}
+ #form h2{margin-bottom:.3em}
+ #form{break-before:page;font-size:9.8pt}
+ #form section{margin:.5em 0 .3em;padding-top:.45em}
+ .pick{margin:.3em 0}
+ nav,.js textarea,#eligibility{display:none}
+ .js .printValue{display:block;min-height:2.22em;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.42;padding:.25em .5em;border:1px solid #94aab6;border-radius:3px}
+ .js .printValue.tall{min-height:3.46em}
+ .fields{gap:.3em 1em}label,.pick,li{break-inside:avoid}h2{break-after:avoid}
+}
+</style>
+<nav aria-label="试用工具"><a href="#steps">操作指引</a><a href="#form">填写记录</a><button type="button" id="print">打印或存为 PDF</button></nav>
+<main>
+<noscript>预览模式无法检查记录完整性和打印长答，请在允许本地脚本的桌面浏览器中打开。</noscript>
+<article id="steps">
+<header><b>HCognix</b><span>单工位试用　/　01 操作指引</span></header>
+<h1>用一条历史报警验证复盘流程</h1>
+<p class="intro">让工程师独立回答两个问题。哪条记录值得先看？还要查什么才能判断？观察员只计时和记录，若有提示，照实写下。全程离线，不连接设备。</p>
+<aside><strong>开始前　</strong>请现场负责人分别核实本地处理和导出权限，勾选声明不能代替授权。仅用同工位、同次运行的历史日志，先在原环境去除姓名、企业名、地址、序列号和凭据。另备检修记录，先不展示结论。无授权时只点「载入演练」，选 HC-0004，查第 4 行的 ERROR（L1-3）。演练不计入客户试用。</aside>
+<ol>
+<li><h2>准备脱敏日志与空队列</h2><p>用桌面浏览器新开 <b>HCognix-2.4.html</b>，从空队列开始。确认下载目录不自动同步。准备 UTF-8 日志，首行为 <code>time_ms,level,code,message</code>，后续依次为相对毫秒、英文级别、报警码和消息。保留原始行序，勿编造时间或级别。</p></li>
+<li><h2>从新建工单开始计时</h2><p>点「新建工单」时启动秒表。填标题、工位代号，在「报警与日志」粘贴含表头的内容或选 CSV。只用日志。核实授权及脱敏后勾选声明，点「生成研判」。原文行号含表头和空行。请按原行序核对，首条报警不能证明起因。</p></li>
+<li><h2>先找证据，再写判断</h2><p>在「研判摘要」查首条报警的行号、代码及前后文，未匹配就记缺口。在「时间线与证据」查事件号。记下首次提出有据建议的用时。进「工程师复核」，填代号，引用日志 L1，可选对应事件。写明观察、反证和下一步。无法判断选「证据不足」，点「保存复核记录」。</p></li>
+<li><h2>检查能否交接和恢复</h2><p>按授权导出「精简摘要」HTML，检查有无正文、标识或自由文本。无完整导出权限就停表，将未测项记入问题栏。获准后点「导出报告」「保存工单」并分别确认。打开完整 HTML，在新工作台窗口用「打开备份」载入单张 JSON。核对工单号、工位、证据和复核意见后停表。受阻记用时和环节。</p></li>
+<li><h2>最后才核对检修记录</h2><p>将建议与独立检修记录对照，标明漏项或误导。缺对照就选「未知」。请工程师指出最有用和最费时的一步。单个案例无法证明准确率或节省时间。</p></li>
+</ol>
+<aside class="warn"><strong>立即中止　</strong>出现安全升级、人员危险或要求操作设备时，按现场流程人工转交，软件不会代为通知。发现敏感信息、串单、证据不符或意外外发时，停止处理和导出，只记录问题类别并交负责人处理。不得据此改参数、复位或批准复产。</aside>
+<footer>结束时核对留存范围。下载文件及本表可能含明文，只在获准位置保留。按现场要求处理临时副本和剪贴板，关闭试用窗口。关闭页面不会删除已下载的文件。</footer>
+</article>
+<article id="form">
+<header><b>HCognix</b><span>单工位试用　/　02 验收记录</span></header>
+<h1>一次回放，一张记录</h1>
+<p class="intro">本页独立填写，不读取工单，不上传、不自动保存。只记脱敏摘要。按授权打印或存为本地 PDF 后再关闭，长答可能增加页数。未形成建议请写「无」，未测项请在问题栏注明。</p>
+<form autocomplete="off" spellcheck="false">
+<div class="fields">
+<label>日期与场次代号<textarea rows="1"></textarea></label>
+<label>工位代号与工单号<textarea rows="1"></textarea></label>
+<label>试用者与观察员代号<textarea rows="1"></textarea></label>
+<label class="full">工作台版本、系统、浏览器及版本<textarea rows="1"></textarea></label>
+</div>
+<div class="pick" role="group" aria-label="材料"><b>材料性质</b><label><input type="radio" name="src" id="historical">已授权脱敏历史记录</label><label><input type="radio" name="src">演练，排除在客户验收外</label></div>
+<div class="pick"><b>事前核实</b><label><input type="checkbox">允许本地复盘</label><label><input type="checkbox">允许完整导出</label><label><input type="checkbox">已人工脱敏检查</label></div>
+<section>
+<h2>01　流程与耗时</h2>
+<div class="fields">
+<label>首次有据建议用时（分秒）<textarea rows="1"></textarea></label>
+<label>总用时或中止用时（分秒）<textarea rows="1"></textarea></label>
+<label>提示次数与环节<textarea rows="1"></textarea></label>
+</div>
+<div class="pick"><b>完成项</b><label><input type="checkbox">日志核对</label><label><input type="checkbox">复核保存</label><label><input type="checkbox">报告核对</label><label><input type="checkbox">工单恢复一致</label></div>
+<div class="pick" role="group" aria-label="操作结果"><b>操作结果</b><label><input type="radio" name="flow" id="independent">独立完成</label><label><input type="radio" name="flow">提示后完成</label><label><input type="radio" name="flow">未完成</label><label><input type="radio" name="flow">中止</label></div>
+</section>
+<section>
+<h2>02　先记录试用判断，再对照独立证据</h2>
+<div class="fields">
+<label class="full">日志编号、事件号及原始行号、工程师判断、仍需核对的材料<textarea rows="2"></textarea></label>
+<label class="full">检修记录代号及依据、漏报或误导之处。若试用者事先知道结果，请注明<textarea rows="2"></textarea></label>
+</div>
+<div class="pick" role="group" aria-label="检修记录对照"><b>对照结果</b><label><input type="radio" name="ref">支持</label><label><input type="radio" name="ref">部分支持</label><label><input type="radio" name="ref">冲突</label><label><input type="radio" name="ref">未知</label></div>
+</section>
+<section>
+<h2>03　工程师反馈与处置</h2>
+<div class="fields">
+<label class="full">工程师原话或经其确认的摘要。哪一步有用，哪一步最费时，愿不愿再用？<textarea rows="2"></textarea></label>
+<label class="full">问题编号、环节、预期与实际、复现条件。敏感或安全事件只记类别和转交状态<textarea rows="2"></textarea></label>
+<label class="full">复核人代号、文件留存或清理情况、下一步及负责人代号<textarea rows="1"></textarea></label>
+</div>
+<div class="pick" role="group" aria-label="本次流程验收"><b>流程验收</b><label><input type="radio" name="res" id="pass" aria-describedby="eligibility" disabled>通过</label><label><input type="radio" name="res">整改后复试</label><label><input type="radio" name="res">未完成测试</label><label><input type="radio" name="res">中止</label><label><input type="radio" name="res">不适用</label></div>
+</section>
+</form>
+<footer>通过条件为已授权历史材料、三项事前核实、独立完成四项、可追溯依据或明确缺口、无中止事件。演练选不适用。冲突须单独复查。本表只评流程，不用于确认诊断效果或批准上线。</footer>
+<aside id="eligibility" role="status"></aside>
+</article>
+</main>
+<script>
+for(const t of document.querySelectorAll('textarea')){
+ const mirror=document.createElement('span')
+ mirror.className='printValue'+(t.rows>1?' tall':'')
+ mirror.setAttribute('aria-hidden','true')
+ t.after(mirror)
+}
+document.documentElement.classList.add('js')
+const form=document.querySelector('form')
+const pass=document.getElementById('pass')
+const statusLine=document.getElementById('eligibility')
+function checkRecord(){
+ const missing=[]
+ if(!document.getElementById('historical').checked)missing.push('授权历史材料')
+ if(form.querySelector('input[type=checkbox]:not(:checked)'))missing.push('事前核实及四个完成项')
+ if(!document.getElementById('independent').checked)missing.push('独立完成')
+ if(!form.querySelector('input[name=ref]:checked'))missing.push('对照结果（可选未知）')
+ if(Array.from(form.querySelectorAll('textarea')).some(t=>!t.value.trim())) missing.push('全部文字栏（无问题写“无”）')
+ pass.disabled=!!missing.length
+ if(pass.disabled)pass.checked=false
+ statusLine.textContent=missing.length?'选择“通过”前还需核实或填写'+missing.join('、')+'。不符合时照实选其他结果。':'各栏已填。请人工核对内容是否属实，自行判定流程结果。'
+}
+form.addEventListener('input',checkRecord)
+form.addEventListener('change',checkRecord)
+window.addEventListener('pageshow',checkRecord)
+checkRecord()
+window.addEventListener('beforeprint',()=>{checkRecord();for(const t of document.querySelectorAll('textarea')) t.nextElementSibling.textContent=t.value})
+document.getElementById('print').addEventListener('click',()=>window.print())
+</script>
+</html>
